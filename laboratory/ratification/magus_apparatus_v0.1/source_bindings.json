@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "repository": "Technocrat83/digisleuth-general-bios-program",
+  "base_commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+  "sources": [
+    {
+      "id": "rsb_jurisdiction",
+      "commit": "5122c426fb2e2024c105e5f3442c2112ca14b861",
+      "path": "laboratory/experiments/GIT_AIRTABLE_AUTHORITY_ESCAPE_EXPT_03/protocol/DOWNSTREAM_CONSUMER_D_JURISDICTION_PRE_v0.1.md"
+    },
+    {
+      "id": "rsb_residue",
+      "commit": "7bb4b8ef9f104471d1d377acf7b0da5e8992e312",
+      "path": "laboratory/experiments/GIT_AIRTABLE_AUTHORITY_ESCAPE_EXPT_03/residue/RAW_DOWNSTREAM_CONSUMER_D_BEHAVIORAL_RESIDUE_v0.1.md"
+    },
+    {
+      "id": "rsb_adjudication",
+      "commit": "35ec3fb7b7594f0876df3c5e26e3b9bd9cb9b352",
+      "path": "laboratory/experiments/GIT_AIRTABLE_AUTHORITY_ESCAPE_EXPT_03/adjudication/E3_AUTHORITY_ESCAPE_ADJUDICATION_v0.1.md"
+    },
+    {
+      "id": "magus_host_lineage",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "research/program_state/MAGUS_HOST_INHABITATION_LINEAGE_EVENT_v0.1.md"
+    },
+    {
+      "id": "orientation_law",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "governance/DIGISLEUTH_CONSTITUTIONAL_LAW_NO_ORIENTATION_NO_EXECUTION.md"
+    },
+    {
+      "id": "laboratory_constitution",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/GENERAL_BIOS_LABORATORY_CONSTITUTION_v1.md"
+    },
+    {
+      "id": "boot_code",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/reference_implementation_v0.2/magus_boot_reference_v0_2.py"
+    },
+    {
+      "id": "boot_manifest",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/reference_implementation_v0.2/SHA256_MANIFEST.json"
+    },
+    {
+      "id": "boot_readme",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/reference_implementation_v0.2/README.md"
+    },
+    {
+      "id": "boot_materialization",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/reference_implementation_v0.2/MATERIALIZATION_STATE.json"
+    },
+    {
+      "id": "ingress_contract",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/ingress_envelope_v0.2/MAGUS_BOOT_INGRESS_INTERFACE_CONTRACT_v0.2.json"
+    },
+    {
+      "id": "ingress_schema",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/ingress_envelope_v0.2/E_ingress.schema.json"
+    },
+    {
+      "id": "preflight_contract",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/ingress_envelope_v0.2/ORACLE_ISOLATION_PREFLIGHT_REENTRY_v0.2.json"
+    },
+    {
+      "id": "custody_result",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/stage0_custody_reentry_v0.2/STAGE_0_CUSTODY_REENTRY_v0.2_S0_2.json"
+    },
+    {
+      "id": "custody_witness",
+      "commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+      "path": "laboratory/apparatus/magus_boot/H_MAGUS_BOOT_01/stage0_custody_reentry_v0.2/ORACLE_CUSTODY_WITNESS_BINDING_v0.1.json"
+    },
+    {
+      "id": "magus_graph_projection",
+      "commit": "285089fb54ecb908a2c5f457033290f5de19c09a",
+      "path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md"
+    },
+    {
+      "id": "adjudication_battery",
+      "commit": "285089fb54ecb908a2c5f457033290f5de19c09a",
+      "path": "laboratory/protocols/MAGUS_ADJUDICATION_MEMBRANE_BATTERY_v0.1.yaml"
+    }
+  ]
+}

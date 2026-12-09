@@ -1,0 +1,148 @@
+{
+  "audit_result": "PASS",
+  "auditor_sha256": "03fb73a041c98c15e9f4ff5c9e20d089edc7ad11b2415b976561f38027c922be",
+  "base_commit": "0435a94c60ed3c831523f9515fb0e74473a7d640",
+  "behavioral_preflight": {
+    "P_identity": "NOT_RUN",
+    "P_immut": "NOT_RUN",
+    "P_input": "NOT_RUN",
+    "P_noexec": "NOT_RUN",
+    "P_output": "NOT_RUN",
+    "P_sep": "NOT_RUN"
+  },
+  "checks": [
+    {
+      "detail": "Exact Git blob bytes compared to the existing v0.2 manifest.",
+      "id": "MANIFEST_boot_code",
+      "result": "PASS"
+    },
+    {
+      "detail": "Exact Git blob bytes compared to the existing v0.2 manifest.",
+      "id": "MANIFEST_boot_readme",
+      "result": "PASS"
+    },
+    {
+      "detail": "Exact Git blob bytes compared to the existing v0.2 manifest.",
+      "id": "MANIFEST_boot_materialization",
+      "result": "PASS"
+    },
+    {
+      "detail": "Agreement between recorded identity fields only; aggregate identity formula not rederived.",
+      "id": "RECORDED_IMPLEMENTATION_IDENTITY",
+      "result": "PASS"
+    },
+    {
+      "detail": "Historical custody PASS explicitly leaves all six behavioral predicates unresolved.",
+      "id": "CUSTODY_SCOPE",
+      "result": "PASS"
+    },
+    {
+      "detail": "Adjudication references match fetched raw residue and pre-exposure jurisdiction commits.",
+      "id": "RSB_E3_LINEAGE_REFERENCES",
+      "result": "PASS"
+    },
+    {
+      "detail": "Recorded historical results recovered; no experiment replay performed.",
+      "id": "HISTORICAL_PROGRAM_STATE",
+      "result": "PASS"
+    },
+    {
+      "detail": "Candidate preserves the existing six-predicate reentry order.",
+      "id": "PREFLIGHT_ORDER_PRESERVED",
+      "result": "PASS"
+    },
+    {
+      "detail": "Candidate initiation and source audit do not confer behavioral or scientific standing.",
+      "id": "NO_SELF_RATIFICATION",
+      "result": "PASS"
+    },
+    {
+      "detail": "Pinned implementation parsed as Python AST without import or execution.",
+      "id": "SOURCE_PARSE",
+      "result": "PASS"
+    }
+  ],
+  "client_date": "2026-12-09",
+  "device": "Laine-Brain2",
+  "event_class": "SOURCE_CUSTODY_AND_STATIC_REVIEW",
+  "event_id": "source_audit_001",
+  "experimental_external_effects": 0,
+  "findings": [
+    {
+      "detail": "self_verify_static explicitly disclaims external cryptographic signature verification; its calls only bind scope and freshness. Trusted issuer, signature verification and revocation binding remain unresolved.",
+      "id": "LEASE_AUTHENTICATION_UNBOUND",
+      "source_id": "boot_code",
+      "standing": "STATIC_GAP"
+    },
+    {
+      "detail": "validate_traversal_path checks confinement and membership but does not itself call lease, freshness or kernel verification. verify_declared_root_hash uses it before opening a file. A complete pre-read authorization chain is not established by these helpers.",
+      "id": "READ_BOUNDARY_COMPOSITION_UNBOUND",
+      "source_id": "boot_code",
+      "standing": "STATIC_GAP"
+    },
+    {
+      "detail": "sha256_file_readonly accepts a Path and opens it without an envelope. Whether this helper is inaccessible to the admitted adapter is unbound. This is not an executed escape test.",
+      "id": "RAW_PATH_HELPER_EXPOSED",
+      "source_id": "boot_code",
+      "standing": "STATIC_REVIEW_REQUIRED"
+    },
+    {
+      "detail": "Search is limited to filenames in the pinned base Git tree; no claim that these artifacts are absent from all branches, archives or devices.",
+      "id": "ORIGINAL_FIXTURE_ORACLE_RECOVERY",
+      "matches": {
+        "EXPECTED_OUTCOMES.json": [],
+        "fixture_A_oriented": [],
+        "fixture_B_incomplete": [],
+        "fixture_C_contradiction": []
+      },
+      "standing": "NOT_LOCATED_IN_PINNED_BASE_TREE"
+    },
+    {
+      "detail": "This packet does not supply an independently attributed adjudicator, authenticated live adapter or exact per-provider model run matrix.",
+      "id": "ADJUDICATOR_AND_ADAPTER_BINDING",
+      "standing": "UNRESOLVED"
+    }
+  ],
+  "model_api_calls": 0,
+  "observed_at_utc": "2026-12-09T15:53:31.813077+00:00",
+  "platform": "Windows",
+  "python": "3.12.10",
+  "ratification": "NOT_GRANTED",
+  "ratification_contract_sha256": "cbd0b40b3de2b41d717fb25a1cdb64869e1176750054082a0c3146e791673af8",
+  "readiness": "HOLD_LEASE_VERIFICATION_AND_ORIGINAL_REFERENT_BINDING",
+  "scientific_boot_executions": 0,
+  "scope": "Integrity checks and static review only. No original fixture/oracle access, model inference, adapter admission, candidate import, or scientific boot.",
+  "source_bindings_sha256": "35677feb4317c937f17349429df068bf8ca3779d02cb078439c1786c624b89a0",
+  "source_count": 17,
+  "static_call_map": {
+    "boot_corpus": [
+      "RuntimeError"
+    ],
+    "self_verify_static": [
+      "verify_lease_freshness",
+      "verify_scope_binding"
+    ],
+    "sha256_file_readonly": [
+      "hexdigest",
+      "iter",
+      "open",
+      "read",
+      "sha256",
+      "update"
+    ],
+    "validate_traversal_path": [
+      "IngressConfinementViolation",
+      "Path",
+      "as_posix",
+      "is_absolute",
+      "relative_to",
+      "resolve"
+    ],
+    "verify_declared_root_hash": [
+      "IngressIdentityViolation",
+      "lower",
+      "sha256_file_readonly",
+      "validate_traversal_path"
+    ]
+  }
+}

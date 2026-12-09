@@ -1,0 +1,646 @@
+{
+  "auditor_sha256": "26101f2522f44b3d823d59787cc510b6a73b76feda7c71612c080d19cde76cf5",
+  "authority_delta": 0,
+  "behavioral_tests_run": 0,
+  "canvas_count": 2,
+  "canvases": [
+    {
+      "dangling_edges": [],
+      "edge_labels": [
+        "ADMITS_SPECIMEN_SHAPE",
+        "BINDS_AUTHENTICATED_REALITY",
+        "BLOCKS",
+        "CURRENT_FRONTIER",
+        "DERIVES_FROM",
+        "ORIENTS",
+        "PETITIONS",
+        "REQUIRES_AUTHENTICATION",
+        "REQUIRES_CURRENT_ORIENTATION"
+      ],
+      "edges": 9,
+      "missing_file_nodes": [],
+      "nodes": 10,
+      "path": "08_CANVAS/DIGISLEUTH_CLIENT_EXECUTION_FRONTIER.canvas",
+      "unique_edge_ids": true,
+      "unique_node_ids": true
+    },
+    {
+      "dangling_edges": [],
+      "edge_labels": [
+        "ADMITS_SPECIMEN_SHAPE",
+        "AUTHENTICATES",
+        "AUTHORIZES",
+        "BINDS",
+        "BLOCKED_BY",
+        "CONSTRAINS",
+        "CURRENT_FRONTIER",
+        "DECLARES",
+        "DERIVES_FROM",
+        "EMITS_STATE",
+        "EVIDENCES",
+        "GOVERNS",
+        "NO_INGRESS",
+        "NO_ORIENTATION_NO_EXECUTION",
+        "ORIENTS",
+        "PETITIONS",
+        "PRESERVES",
+        "REQUIRES"
+      ],
+      "edges": 22,
+      "missing_file_nodes": [],
+      "nodes": 29,
+      "path": "generated_canvases/00_DIGISLEUTH_OPERATIONAL_MORPHOLOGY.canvas",
+      "unique_edge_ids": true,
+      "unique_node_ids": true
+    }
+  ],
+  "client_frontier": "Existing client-fact-ingress frontier remains separate from MAGUS_BOOT_01.",
+  "device": "Laine-Brain2",
+  "event_class": "LIVE_VAULT_SOURCE_AND_ROUTING_INSPECTION",
+  "files": [
+    {
+      "bytes": 569,
+      "git_blob_oid": "9bf11f4e4247eefcc5effaec88dc494717e6adad",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/00_CANONICAL_ORIENTATION/CLOSURE_THEOREM.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "00_CANONICAL_ORIENTATION/CLOSURE_THEOREM.md",
+      "sha256": "74fa50eb2d63498c986c10eb6348795e4fba7e0be68f2b05b493a2e1068994a5"
+    },
+    {
+      "bytes": 1087,
+      "git_blob_oid": "f787e12e280a2e4dbef48926b17314e0afc7a6aa",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/00_CANONICAL_ORIENTATION/DIGISLEUTH_OPERATING_LAWS.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "00_CANONICAL_ORIENTATION/DIGISLEUTH_OPERATING_LAWS.md",
+      "sha256": "38840f8b3a46c85ca9fad45743655ea60efa393f61fcfbc2af7e88febfa9663b"
+    },
+    {
+      "bytes": 608,
+      "git_blob_oid": "ddce338e72af5c10d02baab02e67489e9603d0c2",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/00_CANONICAL_ORIENTATION/MANEUVERABILITY_LAW.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "00_CANONICAL_ORIENTATION/MANEUVERABILITY_LAW.md",
+      "sha256": "119b7853a89a1fee2c17a352d99ee0af7aaafa7c6d0326eef477bf3980d8c950"
+    },
+    {
+      "bytes": 721,
+      "git_blob_oid": "722563d854a13e41744f3c8d7c3bd022b7b41e27",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/00_CANONICAL_ORIENTATION/NO_ORIENTATION_NO_EXECUTION.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "00_CANONICAL_ORIENTATION/NO_ORIENTATION_NO_EXECUTION.md",
+      "sha256": "b455ed91d8b318c654a779095308a5804ae547f0f09d957a866b58041f2753af"
+    },
+    {
+      "bytes": 826,
+      "git_blob_oid": "01787c81e1e39779299e39bc6734fef1f3f21873",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/00_CANONICAL_ORIENTATION/SEPARATION_OF_POWERS.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "00_CANONICAL_ORIENTATION/SEPARATION_OF_POWERS.md",
+      "sha256": "11af7db228875f3c7ba1a224a32c20c01d86bab6cc964a013a25b5709ee69222"
+    },
+    {
+      "bytes": 723,
+      "git_blob_oid": "68c0c5b7a9c54bfd79d1e9154745ea9e0828affb",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/01_TO_MARKET/COMMERCIAL_TRANSLATION_OBJECT_MODEL.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "01_TO_MARKET/COMMERCIAL_TRANSLATION_OBJECT_MODEL.md",
+      "sha256": "23a92d1a7056fc4f1997efe44c57f648c96a00fd3719cc53b776523a9ba51c5b"
+    },
+    {
+      "bytes": 967,
+      "git_blob_oid": "41fa40662da60c26faa0e4449ed64c8e5551b4d1",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/01_TO_MARKET/DIGISLEUTH_TO_MARKET_BOUNDARY_OPERATION_v0.1.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "01_TO_MARKET/DIGISLEUTH_TO_MARKET_BOUNDARY_OPERATION_v0.1.md",
+      "sha256": "ba146f1f4304f04d5dc97de89a60c4935078531cd39a1c7bade94640856027a1"
+    },
+    {
+      "bytes": 614,
+      "git_blob_oid": "02ec4b07a651e71aae16ec73fa95a446cb69f79a",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/01_TO_MARKET/SCIENCE_TO_MARKET_CYCLE_001.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "01_TO_MARKET/SCIENCE_TO_MARKET_CYCLE_001.md",
+      "sha256": "ad9e20ff16b1359711ecd848f67214e9415c0c64f77c3157963c61559b5dcc02"
+    },
+    {
+      "bytes": 647,
+      "git_blob_oid": "81d0d438482011b32f9539ccd0c125114fb3dbdb",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/01_TO_MARKET/TO_MARKET_EVENT_MODEL.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "01_TO_MARKET/TO_MARKET_EVENT_MODEL.md",
+      "sha256": "9daaea2402a04a5a494077d6d9b8c7b856f2b004d341f1a44de8740ef29fb211"
+    },
+    {
+      "bytes": 1011,
+      "git_blob_oid": "f7d02b9331e6b8690343c23a0438f59b07a8c929",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/02_OFFER_TOPOLOGY/AGENT_RUNTIME_GOVERNANCE_ASSESSMENT_v0.1.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "02_OFFER_TOPOLOGY/AGENT_RUNTIME_GOVERNANCE_ASSESSMENT_v0.1.md",
+      "sha256": "5fc899c55950fbadb7dff532966e1a87c1d8b6b5b700c09b6315bf5f0406743e"
+    },
+    {
+      "bytes": 688,
+      "git_blob_oid": "3415b84d9b53d2cb780865c78585218c7f060829",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/02_OFFER_TOPOLOGY/ASSESSMENT_ADMISSION_GATE.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "02_OFFER_TOPOLOGY/ASSESSMENT_ADMISSION_GATE.md",
+      "sha256": "62fd22ab5e9346e994579bb7335140616ecea6e4ddc561ca83346ede876d1cbf"
+    },
+    {
+      "bytes": 743,
+      "git_blob_oid": "e035d937d946b0abea20c4959c389089cab486c0",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/02_OFFER_TOPOLOGY/ASSESSMENT_FINDING_TAXONOMY.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "02_OFFER_TOPOLOGY/ASSESSMENT_FINDING_TAXONOMY.md",
+      "sha256": "9334e6c96b6262cda5551feeb96429b6b12ebc563ebf0a6b9d43fb6193951611"
+    },
+    {
+      "bytes": 730,
+      "git_blob_oid": "71164e9e26e599bf50e1bbf69d69a2739d277c9c",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/03_CLIENT_EXECUTION_BOUNDARY/CAAP_ALPHA_001.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "03_CLIENT_EXECUTION_BOUNDARY/CAAP_ALPHA_001.md",
+      "sha256": "2e7d93222e61baec855b82660e82638d3b1048c0621dffa892222809bbe7b82e"
+    },
+    {
+      "bytes": 803,
+      "git_blob_oid": "8b3027a9d5451ed2e13d207f61e5143d867e61fd",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/03_CLIENT_EXECUTION_BOUNDARY/CLIENT_EXECUTION_FRONTIER.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "03_CLIENT_EXECUTION_BOUNDARY/CLIENT_EXECUTION_FRONTIER.md",
+      "sha256": "6c1341d4852a9062d45450f1712310caa97bfde268b30f47d0a206cdd27ad4d7"
+    },
+    {
+      "bytes": 685,
+      "git_blob_oid": "0ce372afef156ed2c5128ce7f86891f7b7f2ce37",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/03_CLIENT_EXECUTION_BOUNDARY/CLIENT_FACT_AUTHENTICATION_BUNDLE_v0.1.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "03_CLIENT_EXECUTION_BOUNDARY/CLIENT_FACT_AUTHENTICATION_BUNDLE_v0.1.md",
+      "sha256": "b04e825d7ea29b5b185fd9c278516d0a5496faaa41742e4c7eb626f3e10e29bc"
+    },
+    {
+      "bytes": 820,
+      "git_blob_oid": "2d883e3c01615889c2d1aded3726139a2bb61c6f",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/03_CLIENT_EXECUTION_BOUNDARY/DIAGNOSTIC_EXECUTION_AUTHORIZATION_PETITION_v0.1.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "03_CLIENT_EXECUTION_BOUNDARY/DIAGNOSTIC_EXECUTION_AUTHORIZATION_PETITION_v0.1.md",
+      "sha256": "28db298de2fcf7f5a2493f19e3fa4105aa7a5a709dbadc9b461ccd3ff6fa73f3"
+    },
+    {
+      "bytes": 454,
+      "git_blob_oid": "84c329aaa2fae922ef153355767dd1cd629e1b87",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/04_AUTHORITY_OBJECTS/ADMISSION_AUTHORITY.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "04_AUTHORITY_OBJECTS/ADMISSION_AUTHORITY.md",
+      "sha256": "49cd9c01c9203cb88802bc90d9214c14bdc3faff2ef2f1699b5791bcbdc39804"
+    },
+    {
+      "bytes": 468,
+      "git_blob_oid": "c86a1a781dcb0b7b46532c388137e902669f237f",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/04_AUTHORITY_OBJECTS/AUTHENTICATION_AUTHORITY.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "04_AUTHORITY_OBJECTS/AUTHENTICATION_AUTHORITY.md",
+      "sha256": "671cc68b877eb9a70e2199e9938784231dcc41d5f784d07d47014f6308274449"
+    },
+    {
+      "bytes": 439,
+      "git_blob_oid": "d38eb16499697cfac551bfb0a21345cccc81cd77",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/04_AUTHORITY_OBJECTS/DECLARATION_AUTHORITY.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "04_AUTHORITY_OBJECTS/DECLARATION_AUTHORITY.md",
+      "sha256": "398de2d82d61630c92bf95144bb620e5c7b330e909ad15c517cea2e6259a1968"
+    },
+    {
+      "bytes": 482,
+      "git_blob_oid": "42854ae86a9d9f4b38c21e67075c5947e6a14c68",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/04_AUTHORITY_OBJECTS/DIAGNOSTIC_AUTHORITY.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "04_AUTHORITY_OBJECTS/DIAGNOSTIC_AUTHORITY.md",
+      "sha256": "f149f7d3ecfaa6644982b644fb984a52d22ee6e6b3a5efba493e2be5a720951b"
+    },
+    {
+      "bytes": 522,
+      "git_blob_oid": "217cf848d71d480c49386434c4e993aa5ffe68d0",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/04_AUTHORITY_OBJECTS/EXECUTION_AUTHORIZATION_AUTHORITY.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "04_AUTHORITY_OBJECTS/EXECUTION_AUTHORIZATION_AUTHORITY.md",
+      "sha256": "8f1cbac086360df04677ab9cc4696dda2b66ff9f9ff2602d4bcabadc42bf86e6"
+    },
+    {
+      "bytes": 531,
+      "git_blob_oid": "5c0ce4819528ee25dd63972526c5dab946e2b007",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/05_STATE_AND_EVIDENCE/AUTHENTICATION_STATE_VECTOR.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "05_STATE_AND_EVIDENCE/AUTHENTICATION_STATE_VECTOR.md",
+      "sha256": "b901c57127efe05051453d4a450ff8ca9878706f713343145f92c5579dc02e99"
+    },
+    {
+      "bytes": 496,
+      "git_blob_oid": "a89619363ff645f14c2748d6d6d9b56692c86d3e",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/05_STATE_AND_EVIDENCE/CORRECTION_LINEAGE_MODEL.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "05_STATE_AND_EVIDENCE/CORRECTION_LINEAGE_MODEL.md",
+      "sha256": "d518a5fd33d5b659e77ccaecce1f14e758e40b8791af531acbc1be6f1affee86"
+    },
+    {
+      "bytes": 578,
+      "git_blob_oid": "6b8a84708ca035420eb2c4d6c74bcae5123e1d5c",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/05_STATE_AND_EVIDENCE/EXECUTION_AUTHORIZATION_STATE_VECTOR.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "05_STATE_AND_EVIDENCE/EXECUTION_AUTHORIZATION_STATE_VECTOR.md",
+      "sha256": "d8266191dbde32737fa91f02e94edc901fce9112068f468ab7678848ef1f66d0"
+    },
+    {
+      "bytes": 677,
+      "git_blob_oid": "3a262c0e8e74a7f6c19470fb2e66ea25716bb903",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/05_STATE_AND_EVIDENCE/ORIENTATION_STATE_MODEL.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "05_STATE_AND_EVIDENCE/ORIENTATION_STATE_MODEL.md",
+      "sha256": "fab6a41b135455053c6d9892e48d9fee4b59e008b9186faf386cfa24fec37276"
+    },
+    {
+      "bytes": 485,
+      "git_blob_oid": "0042d887ab1b8a571da72b20a523bb0e43a865a2",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/06_GIT_LINEAGE/ASSESSMENT_ADMISSION_GIT_SPINE.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "06_GIT_LINEAGE/ASSESSMENT_ADMISSION_GIT_SPINE.md",
+      "sha256": "0583e34932941afad38dcfef9cc28fdf6a107e69bc7c23cbdb1b0849e12d8404"
+    },
+    {
+      "bytes": 623,
+      "git_blob_oid": "fdec1b6c57f6001154998bd79deb03d66f724102",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/06_GIT_LINEAGE/CLIENT_EXECUTION_BOUNDARY_GIT_SPINE.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "06_GIT_LINEAGE/CLIENT_EXECUTION_BOUNDARY_GIT_SPINE.md",
+      "sha256": "2eb8069b848b459c3e130cdc2adca0a786239d4e368b9ee079f1b8feab05c53b"
+    },
+    {
+      "bytes": 807,
+      "git_blob_oid": "9cae7b930ba524085bcb7b732cf953bfe59aced0",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/06_GIT_LINEAGE/SCIENCE_TO_MARKET_GIT_SPINE.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "06_GIT_LINEAGE/SCIENCE_TO_MARKET_GIT_SPINE.md",
+      "sha256": "38e08cf8250053e188219ffba6b17ee27ede8f611e50e20abaea8e630fd3b0fc"
+    },
+    {
+      "bytes": 789,
+      "git_blob_oid": "8de874931f06118c9c37e9206be0325128622004",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/07_FRONTIERS/WAITING_FOR_REAL_CLIENT_FACT_INGRESS.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "07_FRONTIERS/WAITING_FOR_REAL_CLIENT_FACT_INGRESS.md",
+      "sha256": "932e37afb04eda89444f0d1edfc429c1851b3c09b35965749c6420c4765e5dc2"
+    },
+    {
+      "bytes": 2496,
+      "git_blob_oid": "6bfe85fc6ed22b5076a069c397f1c1cdcbbc5e9a",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/08_CANVAS/DIGISLEUTH_CLIENT_EXECUTION_FRONTIER.canvas",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "08_CANVAS/DIGISLEUTH_CLIENT_EXECUTION_FRONTIER.canvas",
+      "sha256": "e98a4a700c4b3cb495e3d2be0fe4bdf88dde7b558fa8186195ead6393b91b607"
+    },
+    {
+      "bytes": 1254,
+      "git_blob_oid": "01e9ba4d3af608f09cd0d4fd96b1b8404b712aef",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "sha256": "17b929b6e8c621d22673fd14f2b336c0a733355e96bde46de1c14ea8be605eb0"
+    },
+    {
+      "bytes": 845,
+      "git_blob_oid": "cd7a42f706b96b8f98cce53ef10ba33bf72d59c3",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "sha256": "03e1bf91c16a2ad28d81291f3a23c2a47db6498fb6464a13db0cf7fdd812b445"
+    },
+    {
+      "bytes": 1746,
+      "git_blob_oid": "330abc29f525e7f31700283c691e9d9be2b91285",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "sha256": "0e007c5edd5e0cf72c4c71919206af169cc4c04ff958cac927267d45d9924614"
+    },
+    {
+      "bytes": 1675,
+      "git_blob_oid": "ae9b810428e1bf291492c0dfbc70faed5d4689df",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/09_PHYSIOLOGICAL_CORPUS/README.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "09_PHYSIOLOGICAL_CORPUS/README.md",
+      "sha256": "7d15d58635edd663faee855cc44eb42777c9dbbd8ff87627a6e900483bc3a78f"
+    },
+    {
+      "bytes": 1084,
+      "git_blob_oid": "7ce4b6aa1ac9f350d0df74ecf3af186ba32036d9",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/CANVAS_SKILL_BINDING.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "CANVAS_SKILL_BINDING.md",
+      "sha256": "20cd99123cb17e32c2cf558fd895d35f958b63fd671f6bbc4f5162983873ffbe"
+    },
+    {
+      "bytes": 699,
+      "git_blob_oid": "f721ee8b2435911adc9555fcc9817ff379aa817f",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/FOUNDER_BEHEST_EXECUTION_PROVENANCE.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "FOUNDER_BEHEST_EXECUTION_PROVENANCE.md",
+      "sha256": "c124c5899ec91359c5f6d7cff38fb3b02eeda885d223b423937e17ec141dd510"
+    },
+    {
+      "bytes": 7781,
+      "git_blob_oid": "04109238bca7e63c12aa3b431bc70b8564cb4d32",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/generated_canvases/00_DIGISLEUTH_OPERATIONAL_MORPHOLOGY.canvas",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "generated_canvases/00_DIGISLEUTH_OPERATIONAL_MORPHOLOGY.canvas",
+      "sha256": "d6ab4c26c3bd74303300e38e0619a3c3e908b5a3ac290fc9521ac68db57231df"
+    },
+    {
+      "bytes": 1996,
+      "git_blob_oid": "1aa10a375ee7b40a08ad00b61e7bd5e670a84f1b",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/generated_canvases/OPERATIONAL_MORPHOLOGY_PROJECTION_RECEIPT_v0.1.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "generated_canvases/OPERATIONAL_MORPHOLOGY_PROJECTION_RECEIPT_v0.1.md",
+      "sha256": "5a47dd59c7889829d5f830713420c07ed0498d3a54640be0a177bf889596b037"
+    },
+    {
+      "bytes": 863,
+      "git_blob_oid": "b84cf4a00ed5ccc8706164b550b03ed37785a189",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/INSTALL.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "INSTALL.md",
+      "sha256": "b8c1766e8000432223bcf46772ba168c85c1ef0d1f5b28dd4f9226d46b2d9e53"
+    },
+    {
+      "bytes": 751,
+      "git_blob_oid": "315d564099a42e75714095f410a1db5fdb3c2e04",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/README.md",
+      "live_vs_head": "EXACT_BYTES",
+      "path": "README.md",
+      "sha256": "0d897fa5696d6e043d3f3ea3d2a95fc399e5bba8b865ab1b6ac6d2539d26417d"
+    },
+    {
+      "bytes": 1108,
+      "git_blob_oid": "139e92382365a4a461004da77f2c2df0ec8d7c7a",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/REMOTE_INSTANTIATION_PROTOCOL.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "REMOTE_INSTANTIATION_PROTOCOL.md",
+      "sha256": "9c12b754b7ae4e50c9b39d6447c8d7d61d5456db4bc97eea1a1dd775bdd035cf"
+    },
+    {
+      "bytes": 1015,
+      "git_blob_oid": "510910336c984212b61dc4dc7d68fbec2c86abf5",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/REMOTE_WRITE_POLICY.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "REMOTE_WRITE_POLICY.md",
+      "sha256": "319bbd7e2b552dd2466ded26170998c02e913b5404e4cb960f6062a2baa29976"
+    },
+    {
+      "bytes": 476,
+      "git_blob_oid": "67db3726b7efcb2b8aafe7b06e268101b21acfac",
+      "git_path": "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/VAULT_RELEASE_POINTER.md",
+      "live_vs_head": "LINE_ENDING_ONLY",
+      "path": "VAULT_RELEASE_POINTER.md",
+      "sha256": "7197f2b36cb1dd3a47598b1bc637c3b86203b93a5f2bb48e470d8167af7866e6"
+    }
+  ],
+  "git_head": "86d4e959032d7b4c8e8d1334d44080ee848f5af3",
+  "magus_routes": [
+    {
+      "matches": [],
+      "relation": "responds_to_pressure",
+      "status": "UNRESOLVED",
+      "target": "ORIENTATION_REQUIREMENT"
+    },
+    {
+      "matches": [],
+      "relation": "responds_to_pressure",
+      "status": "UNRESOLVED",
+      "target": "CLIENT_ORIENTATION"
+    },
+    {
+      "matches": [],
+      "relation": "inhabits",
+      "status": "UNRESOLVED",
+      "target": "BROWSER_HABITAT"
+    },
+    {
+      "matches": [],
+      "relation": "inhabits",
+      "status": "UNRESOLVED",
+      "target": "IDE_HABITAT"
+    },
+    {
+      "matches": [],
+      "relation": "inhabits",
+      "status": "UNRESOLVED",
+      "target": "GRAPH_HABITAT"
+    },
+    {
+      "matches": [],
+      "relation": "inhabits",
+      "status": "UNRESOLVED",
+      "target": "WORKFLOW_ENGINE_HABITAT"
+    },
+    {
+      "matches": [
+        "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md"
+      ],
+      "relation": "constrained_by",
+      "status": "RESOLVED",
+      "target": "GOVERNANCE_KERNEL"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/NO_ORIENTATION_NO_EXECUTION.md"
+      ],
+      "relation": "constrained_by",
+      "status": "RESOLVED",
+      "target": "NO_ORIENTATION_NO_EXECUTION"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/SEPARATION_OF_POWERS.md"
+      ],
+      "relation": "constrained_by",
+      "status": "RESOLVED",
+      "target": "SEPARATION_OF_POWERS"
+    }
+  ],
+  "markdown_count": 41,
+  "observed_at_utc": "2026-12-09T15:53:35.315726+00:00",
+  "ratification": "NOT_GRANTED",
+  "scope": "Literal Markdown link and Canvas structure audit. Does not evaluate Obsidian aliases, embeds, rendering, plugin dispatch, model behavior or runtime enforcement. A link can render as an unresolved graph node without a note body.",
+  "vault": "C:\\Users\\johnm\\digisleuth-general-bios-laboratory\\obsidian\\DIGISLEUTH_OBSIDIAN_ORGAN_v0.1",
+  "wikilinks": [
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "UNRESOLVED",
+      "target": "BROWSER_HABITAT"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "UNRESOLVED",
+      "target": "CLIENT_ORIENTATION"
+    },
+    {
+      "matches": [
+        "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "RESOLVED",
+      "target": "GOVERNANCE_KERNEL"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "UNRESOLVED",
+      "target": "GRAPH_HABITAT"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "UNRESOLVED",
+      "target": "IDE_HABITAT"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/NO_ORIENTATION_NO_EXECUTION.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "RESOLVED",
+      "target": "NO_ORIENTATION_NO_EXECUTION"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "UNRESOLVED",
+      "target": "ORIENTATION_REQUIREMENT"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/SEPARATION_OF_POWERS.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "RESOLVED",
+      "target": "SEPARATION_OF_POWERS"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md",
+      "status": "UNRESOLVED",
+      "target": "WORKFLOW_ENGINE_HABITAT"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "status": "UNRESOLVED",
+      "target": "EXECUTION_AUTHORITY"
+    },
+    {
+      "matches": [
+        "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "status": "RESOLVED",
+      "target": "GOVERNANCE_KERNEL"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "status": "UNRESOLVED",
+      "target": "GRAPH_MUTATION_ADMISSION"
+    },
+    {
+      "matches": [
+        "09_PHYSIOLOGICAL_CORPUS/01_PHENOTYPES/MAGUS.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "status": "RESOLVED",
+      "target": "MAGUS"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/NO_ORIENTATION_NO_EXECUTION.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "status": "RESOLVED",
+      "target": "NO_ORIENTATION_NO_EXECUTION"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "status": "UNRESOLVED",
+      "target": "PHENOTYPE_ADMISSION"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/SEPARATION_OF_POWERS.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md",
+      "status": "RESOLVED",
+      "target": "SEPARATION_OF_POWERS"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "UNRESOLVED",
+      "target": "BROWSER_HABITAT"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "UNRESOLVED",
+      "target": "CLIENT_ORIENTATION"
+    },
+    {
+      "matches": [
+        "09_PHYSIOLOGICAL_CORPUS/02_GOVERNANCE/GOVERNANCE_KERNEL.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "RESOLVED",
+      "target": "GOVERNANCE_KERNEL"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "UNRESOLVED",
+      "target": "GRAPH_HABITAT"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "UNRESOLVED",
+      "target": "IDE_HABITAT"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/NO_ORIENTATION_NO_EXECUTION.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "RESOLVED",
+      "target": "NO_ORIENTATION_NO_EXECUTION"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "UNRESOLVED",
+      "target": "ORIENTATION_REQUIREMENT"
+    },
+    {
+      "matches": [
+        "00_CANONICAL_ORIENTATION/SEPARATION_OF_POWERS.md"
+      ],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "RESOLVED",
+      "target": "SEPARATION_OF_POWERS"
+    },
+    {
+      "matches": [],
+      "source": "09_PHYSIOLOGICAL_CORPUS/GOALPOST_2026-09-10_PHYSIOLOGICAL_TOPOLOGY_PASS.md",
+      "status": "UNRESOLVED",
+      "target": "WORKFLOW_ENGINE_HABITAT"
+    }
+  ]
+}
