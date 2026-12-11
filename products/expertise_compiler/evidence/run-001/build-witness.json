@@ -1,0 +1,86 @@
+{
+  "schema": "DIGISLEUTH_PRODUCT_BUILD_WITNESS_v0.1",
+  "product": "business_expertise_compiler",
+  "product_version": "0.1.0",
+  "recorded_at_utc": "2026-12-11T02:49:12.752744+00:00",
+  "repository_revision": "59a74ea4cdcb809e7e7e5f550d9cdfe36a2d144c",
+  "source_hashes": {
+    ".gitattributes": "6a2edcd2334dbc4775b76d07f144ac41f5ee2f454b7f3cc232d6870cc5b6bd8e",
+    ".gitignore": "06fc7ee14527d0eeccb9f1d9bb7ce1d70fe2e53bc36cf4b3133acd8baa2080af",
+    ".vscode/tasks.json": "cc5420a5115ce4200d8dcba546a2fff1bc8b7409920370046c6e55e864e2ff59",
+    "Digisleuth.code-workspace": "3072964baa44c87781ed85abebdab60d8f4c3350a0375ad05cce6cadb919b67e",
+    "products/expertise_compiler/README.md": "fd7c86f7992ff09a05e582acb9ccee41a0d2a7118c50a686e38e2178ee75b958",
+    "products/expertise_compiler/compiler.py": "fdf0953956e14f85f844eb5a2e89e99bfc6045b056572f0bc527208c2b11e91d",
+    "products/expertise_compiler/examples/intake.json": "f9130d2c058dab8730d112f792c6b1edc6b73dcead19d0bf7d74a985933dacb6",
+    "products/expertise_compiler/examples/operator_notes.txt": "d9605e76ac43400b787fbf876c2afb75c3bbe4c794c27c61e324feb37faf9b33",
+    "products/expertise_compiler/requirements.txt": "0969da99a0bc2a1b71ed50584560f4588a37567ac63af3ddbaf3c4617ca5621a",
+    "products/expertise_compiler/tests/test_compiler.py": "354265628299ba7aba1c0cbf035a84b7466d9f8e1f49ea73de81447d266fc0f6",
+    "products/expertise_compiler/witness_build.py": "2d1610cab4c531b15c2fe83fc9cb7771e83d9b94f859357e9d32a8ec2eed2d3d"
+  },
+  "source_unchanged_during_checks": true,
+  "revision_unchanged_during_checks": true,
+  "environment": {
+    "python": "3.12.10",
+    "pyyaml": "6.0.3",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "steps": [
+    {
+      "command": [
+        "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "products/expertise_compiler/tests",
+        "-v"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "step-1.stdout.txt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "step-1.stderr.txt",
+      "stderr_sha256": "bf89528e758c729711ec96b33c3cc17bd9d0422aa163f3b36891b2e4b33a8232"
+    },
+    {
+      "command": [
+        "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "products/expertise_compiler/compiler.py",
+        "compile",
+        "--source",
+        "products/expertise_compiler/examples/operator_notes.txt",
+        "--intake",
+        "products/expertise_compiler/examples/intake.json",
+        "--out-dir",
+        "C:\\Users\\johnm\\Digisleuth\\digisleuth-product-studio\\products\\expertise_compiler\\evidence\\run-001\\bundle"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "step-2.stdout.txt",
+      "stdout_sha256": "1a73ecd7f7414bde9a309b8a07062975cbcd0e53053bfa6d1fc48118aa1ec2bd",
+      "stderr": "step-2.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "products/expertise_compiler/compiler.py",
+        "validate",
+        "--bundle",
+        "C:\\Users\\johnm\\Digisleuth\\digisleuth-product-studio\\products\\expertise_compiler\\evidence\\run-001\\bundle"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "stdout": "step-3.stdout.txt",
+      "stdout_sha256": "87f4d3cb5e4605f28230888cf042b28e1a3acc8dab3575ec69eff89fc72a74ed",
+      "stderr": "step-3.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "status": "PASS_WITHIN_RECORDED_SCOPE",
+  "witness_class": "LOCAL_BUILD_OBSERVATION",
+  "independent_reproduction": "NOT_PERFORMED",
+  "runtime_ingestion": "NOT_INTEGRATED",
+  "canon_effect": "NONE",
+  "authority_effect": "NONE"
+}

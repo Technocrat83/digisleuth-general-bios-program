@@ -1,0 +1,8 @@
+{
+  "format": "DIGISLEUTH_EXPERTISE_BUNDLE_v0.1",
+  "files": {
+    "source.txt": "d9605e76ac43400b787fbf876c2afb75c3bbe4c794c27c61e324feb37faf9b33",
+    "intake.json": "f9130d2c058dab8730d112f792c6b1edc6b73dcead19d0bf7d74a985933dacb6",
+    "packet.yaml": "3396f947a764a06b2016e249273ed6c43519daf64d592b5b179549ad1c5020e6"
+  }
+}

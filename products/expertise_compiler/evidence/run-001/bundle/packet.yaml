@@ -1,0 +1,51 @@
+schema: DIGISLEUTH_BUSINESS_EXPERTISE_PACKET_v0.1
+compiler_version: 0.1.0
+compiler_sha256: fdf0953956e14f85f844eb5a2e89e99bfc6045b056572f0bc527208c2b11e91d
+intake_sha256: 4d0daed936401051c1a46e478edafc23372e497e96bcadf91431eb419429c194
+title: Synthetic operating expertise example
+status: AWAITING_REVIEW
+authority: NONE
+canon_effect: NONE
+promotion_status: NOT_ADMITTED
+source:
+  locator: examples/operator_notes.txt
+  revision: example-v0.1
+  sha256: d9605e76ac43400b787fbf876c2afb75c3bbe4c794c27c61e324feb37faf9b33
+  kind: OPERATOR_NOTES
+  author: Synthetic example; not an authenticated operator
+  captured_at: null
+intended_use: Review a synthetic example of source-linked operating practices
+permitted_processing_scope:
+- Local drafting, compilation and validation
+permitted_result_audience:
+- Founder and product reviewers
+authorized_effort_budget:
+  unit: minutes
+  limit: 10
+claim_candidates:
+- id: C001
+  kind: OPERATOR_STATED_PRACTICE
+  statement: Review the weekly sales goal before making staffing decisions.
+  evidence:
+  - start_line: 1
+    end_line: 1
+    quote: Review the weekly sales goal before making staffing decisions.
+  disposition: REVIEW_REQUIRED
+- id: C002
+  kind: SOURCE_STATEMENT
+  statement: Record the source and assumptions behind each operating rule.
+  evidence:
+  - start_line: 2
+    end_line: 2
+    quote: Record the source and assumptions behind each operating rule.
+  disposition: REVIEW_REQUIRED
+hygiene:
+  quote_integrity: CHECKED
+  claim_truth: NOT_EVALUATED
+  authorship: CALLER_DECLARED_NOT_AUTHENTICATED
+  semantic_verification: NOT_PERFORMED
+  runtime_ingestion: NOT_INTEGRATED
+  scope_and_budget_enforcement: DECLARATIONS_ONLY
+  unresolved:
+  - source.captured_at not supplied; exact source bytes remain digest-bound
+packet_digest: 13cff852452c1e313c5ff505dcf9dbf2da272cfc8169b997dcae35d96eaab157

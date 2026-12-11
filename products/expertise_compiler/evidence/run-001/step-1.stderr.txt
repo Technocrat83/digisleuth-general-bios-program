@@ -1,0 +1,21 @@
+test_changed_source_blocks_stale_intake (test_compiler.CompilerTests.test_changed_source_blocks_stale_intake) ... ok
+test_cli_reports_missing_source_without_traceback (test_compiler.CompilerTests.test_cli_reports_missing_source_without_traceback) ... ok
+test_deterministic_yaml_bundle_preserves_exact_source_bytes (test_compiler.CompilerTests.test_deterministic_yaml_bundle_preserves_exact_source_bytes) ... ok
+test_duplicate_claims_and_invalid_spans_block (test_compiler.CompilerTests.test_duplicate_claims_and_invalid_spans_block) ... ok
+test_fabricated_quote_blocks_output (test_compiler.CompilerTests.test_fabricated_quote_blocks_output) ... ok
+test_intake_cannot_inject_authority (test_compiler.CompilerTests.test_intake_cannot_inject_authority) ... ok
+test_interpretation_remains_separate_and_requires_review (test_compiler.CompilerTests.test_interpretation_remains_separate_and_requires_review) ... ok
+test_json_duplicate_keys_rejected (test_compiler.CompilerTests.test_json_duplicate_keys_rejected) ... ok
+test_missing_scope_and_invalid_budgets_block (test_compiler.CompilerTests.test_missing_scope_and_invalid_budgets_block) ... ok
+test_output_directory_is_never_overwritten (test_compiler.CompilerTests.test_output_directory_is_never_overwritten) ... ok
+test_paraphrase_cannot_masquerade_as_source_statement (test_compiler.CompilerTests.test_paraphrase_cannot_masquerade_as_source_statement) ... ok
+test_rehashed_authority_mutation_still_fails_schema (test_compiler.CompilerTests.test_rehashed_authority_mutation_still_fails_schema) ... ok
+test_tampered_packet_fails_integrity (test_compiler.CompilerTests.test_tampered_packet_fails_integrity) ... ok
+test_unicode_quotes_roundtrip (test_compiler.CompilerTests.test_unicode_quotes_roundtrip) ... ok
+test_unsafe_yaml_and_duplicate_yaml_keys_rejected (test_compiler.CompilerTests.test_unsafe_yaml_and_duplicate_yaml_keys_rejected) ... ok
+test_unsupported_claim_is_retained_in_quarantine (test_compiler.CompilerTests.test_unsupported_claim_is_retained_in_quarantine) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.222s
+
+OK
