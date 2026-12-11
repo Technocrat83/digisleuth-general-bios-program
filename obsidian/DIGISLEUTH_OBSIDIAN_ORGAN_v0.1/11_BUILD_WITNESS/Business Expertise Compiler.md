@@ -31,3 +31,5 @@ CRBRY supplies the recovered organizing pattern. The compiler README records bou
 ## Current frontier
 
 A review interface and source-grounded evaluation of model-assisted extraction. Replit and Airtable remain planned product integrations; no production deployment or operational admission is established.
+
+Separate saved candidate and schema comparison: [[Expertise Compiler - Candidate Lineage]].
