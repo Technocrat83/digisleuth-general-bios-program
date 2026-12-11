@@ -1,0 +1,10 @@
+{
+  "folders": [{"name": "Digisleuth Product Studio", "path": "."}],
+  "settings": {
+    "files.eol": "\n",
+    "files.insertFinalNewline": true,
+    "editor.formatOnSave": false,
+    "explorer.fileNesting.enabled": true
+  },
+  "extensions": {"recommendations": ["ms-python.python", "redhat.vscode-yaml"]}
+}

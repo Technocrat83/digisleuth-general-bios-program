@@ -1,0 +1,48 @@
+{
+  "title": "Synthetic operating expertise example",
+  "source": {
+    "locator": "examples/operator_notes.txt",
+    "revision": "example-v0.1",
+    "sha256": "d9605e76ac43400b787fbf876c2afb75c3bbe4c794c27c61e324feb37faf9b33",
+    "kind": "OPERATOR_NOTES",
+    "author": "Synthetic example; not an authenticated operator",
+    "captured_at": null
+  },
+  "intended_use": "Review a synthetic example of source-linked operating practices",
+  "permitted_processing_scope": [
+    "Local drafting, compilation and validation"
+  ],
+  "permitted_result_audience": [
+    "Founder and product reviewers"
+  ],
+  "authorized_effort_budget": {
+    "unit": "minutes",
+    "limit": 10
+  },
+  "claims": [
+    {
+      "id": "C001",
+      "kind": "OPERATOR_STATED_PRACTICE",
+      "statement": "Review the weekly sales goal before making staffing decisions.",
+      "evidence": [
+        {
+          "start_line": 1,
+          "end_line": 1,
+          "quote": "Review the weekly sales goal before making staffing decisions."
+        }
+      ]
+    },
+    {
+      "id": "C002",
+      "kind": "SOURCE_STATEMENT",
+      "statement": "Record the source and assumptions behind each operating rule.",
+      "evidence": [
+        {
+          "start_line": 2,
+          "end_line": 2,
+          "quote": "Record the source and assumptions behind each operating rule."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Expertise: test", "type": "process", "command": "python", "args": ["-m", "unittest", "discover", "-s", "products/expertise_compiler/tests", "-v"], "options": {"cwd": "${workspaceFolder}"}, "group": {"kind": "test", "isDefault": true}, "problemMatcher": []},
+    {"label": "Expertise: compile example", "type": "process", "command": "python", "args": ["products/expertise_compiler/compiler.py", "compile", "--source", "products/expertise_compiler/examples/operator_notes.txt", "--intake", "products/expertise_compiler/examples/intake.json", "--out-dir", "products/expertise_compiler/build/example-v0.1"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+    {"label": "Expertise: validate example", "type": "process", "command": "python", "args": ["products/expertise_compiler/compiler.py", "validate", "--bundle", "products/expertise_compiler/build/example-v0.1"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+    {"label": "Git: review changes", "type": "process", "command": "git", "args": ["diff", "--stat"], "problemMatcher": []}
+  ]
+}

@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.venv/
+products/expertise_compiler/build/
