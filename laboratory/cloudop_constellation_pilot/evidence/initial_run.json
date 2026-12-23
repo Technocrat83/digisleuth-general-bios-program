@@ -1,0 +1,413 @@
+{
+  "standing": "SYNTHETIC_MECHANICAL_RUN",
+  "model_requests": 0,
+  "llm_behavior": "NOT_RUN",
+  "protocol_conformance": "UNESTABLISHED",
+  "os_node_isolation": "NOT_ESTABLISHED",
+  "steps_per_node": 12,
+  "scripted_checkpoint_correction": true,
+  "post_revocation_delivery": false,
+  "worker_processes_joined": true,
+  "projection": {
+    "adapter": "DEVELOPMENT_ONLY",
+    "policy_version": 2,
+    "views": {
+      "alpha": {
+        "source": "beta",
+        "state": {
+          "schema": "dnl.state.development.v0",
+          "epoch": 1,
+          "sequence": 12,
+          "status": "READY"
+        },
+        "current_epoch": true,
+        "route_active": true
+      },
+      "beta": {
+        "source": "alpha",
+        "state": {
+          "schema": "dnl.state.development.v0",
+          "epoch": 1,
+          "sequence": 13,
+          "status": "ORIENTED"
+        },
+        "current_epoch": true,
+        "route_active": false
+      }
+    },
+    "pending_count": 0,
+    "events": [
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "beta",
+        "receiver": "alpha",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "delivered",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "admitted",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 1
+      },
+      {
+        "kind": "revoked",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": null,
+        "policy_version": 2
+      },
+      {
+        "kind": "delivery_denied",
+        "sender": "alpha",
+        "receiver": "beta",
+        "reason": "route_denied",
+        "policy_version": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+﻿{
+    "RecordedDate":  "2026-12-23",
+    "Host":  "Laine-Brain2",
+    "Platform":  "Windows",
+    "BaseCommit":  "fdfd4845fab8088d388da271fc92716695a742df",
+    "Python":  "3.12.10",
+    "CodexCLI":  "0.179.0",
+    "CodexLogin":  "ChatGPT authenticated",
+    "VSCode":  "1.137.0",
+    "TestsPassed":  12,
+    "DemoReceipt":  "initial_run.json",
+    "SourceBindings":  [
+                           {
+                               "Path":  "kernel.py",
+                               "Sha256":  "3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d"
+                           },
+                           {
+                               "Path":  "node_worker.py",
+                               "Sha256":  "97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4"
+                           },
+                           {
+                               "Path":  "run_pilot.py",
+                               "Sha256":  "4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2"
+                           },
+                           {
+                               "Path":  "tests\\test_pilot.py",
+                               "Sha256":  "d2dfcf05ef2c153590db8ac07f15856177ce11be692346b5a2b4a5d4199d629c"
+                           }
+                       ],
+    "Standing":  "SYNTHETIC_MECHANICAL_RUN",
+    "LLMBehavior":  "NOT_RUN",
+    "OSIsolation":  "NOT_ESTABLISHED"
+}

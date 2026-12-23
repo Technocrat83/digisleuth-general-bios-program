@@ -1,0 +1,9 @@
+{
+  "folders": [{"path": ".", "name": "CloudOp BIOS Organism Pilot"}],
+  "settings": {
+    "chatgpt.openOnStartup": true,
+    "python.defaultInterpreterPath": "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "files.exclude": {"**/__pycache__": true}
+  },
+  "extensions": {"recommendations": ["openai.chatgpt", "ms-python.python"]}
+}
