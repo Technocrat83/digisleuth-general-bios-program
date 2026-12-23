@@ -65,3 +65,12 @@ Long-horizon BIOS organism behavior and the General BIOS Theorem remain untested
 Prepared on Laine-Brain2 on 2026-12-23 in a separate Git worktree based on
 `fdfd4845fab8088d388da271fc92716695a742df`. Existing PGE and Obsidian work is preserved.
 No global Codex settings, credentials, cloud deployments, or existing freezes change.
+
+## Isolation evidence gate
+
+Read ISOLATION_GATE.md and isolation_matrix.pending.json before assigning any
+isolation PASS. Read outcomes and node-visible disclosure are separate from
+modification evidence. Observer qualification and independent custody evidence are
+required. All seven isolation probes and all four positive controls remain NOT_RUN.
+Bind full revisions and retained environment manifests; unknown fields remain open.
+The model adapter stays gated on isolation, with re-verification after introduction.
