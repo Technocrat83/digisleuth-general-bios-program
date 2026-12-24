@@ -1,0 +1,40 @@
+{
+    "schema":  "CLOUDOP_GITHUB_PUSH_RECEIPT_v1",
+    "started_at":  "2026-12-23T20:59:52.6937176-05:00",
+    "verified_at":  "2026-12-23T20:59:55.3602532-05:00",
+    "local_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+    "github_repository":  "Technocrat83/digisleuth-general-bios-program",
+    "remote":  "origin",
+    "branch":  "research/cloudop-constellation-pilot-20261223",
+    "remote_ref":  "refs/heads/research/cloudop-constellation-pilot-20261223",
+    "requested_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+    "push_refspec":  "70f86e7e3ab69e0092eae26f07884715e1f461c4:refs/heads/research/cloudop-constellation-pilot-20261223",
+    "force_used":  false,
+    "remote_before":  [
+
+                      ],
+    "push_exit_code":  0,
+    "push_output":  [
+                        "remote: ",
+                        "remote: Create a pull request for \u0027research/cloudop-constellation-pilot-20261223\u0027 on GitHub by visiting:        ",
+                        "remote:      https://github.com/Technocrat83/digisleuth-general-bios-program/pull/new/research/cloudop-constellation-pilot-20261223        ",
+                        "remote: ",
+                        "To https://github.com/Technocrat83/digisleuth-general-bios-program.git",
+                        "*\t70f86e7e3ab69e0092eae26f07884715e1f461c4:refs/heads/research/cloudop-constellation-pilot-20261223\t[new branch]",
+                        "Done"
+                    ],
+    "verification_method":  "git ls-remote --heads origin exact-ref",
+    "verification_exit_code":  0,
+    "remote_after":  [
+                         "70f86e7e3ab69e0092eae26f07884715e1f461c4\trefs/heads/research/cloudop-constellation-pilot-20261223"
+                     ],
+    "observed_remote_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+    "exact_remote_ref_verified":  true,
+    "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "tested_revision":  null,
+    "controls_and_probes":  "NOT_RUN",
+    "seven_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD",
+    "isolation":  "UNESTABLISHED",
+    "local_llm_behavior":  "UNESTABLISHED"
+}

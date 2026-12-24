@@ -1,0 +1,60 @@
+{
+    "schema":  "CLOUDOP_GITHUB_PUSH_RECEIPT_v1",
+    "started_at":  "2026-12-23T21:01:54.6574751-05:00",
+    "verified_at":  "2026-12-23T21:01:57.1700136-05:00",
+    "github_repository":  "Technocrat83/digisleuth-general-bios-program",
+    "branch":  "general-bios-laboratory-v1",
+    "requested_commit":  "39c238a644de8bb0e2b70fa43a93435cb5a1ba4c",
+    "remote_before":  "285089fb54ecb908a2c5f457033290f5de19c09a",
+    "published_merge_commit":  "923790dae688c3f2c72eb80671b7c7268972dc9d",
+    "merge_parents":  [
+                          "39c238a644de8bb0e2b70fa43a93435cb5a1ba4c",
+                          "285089fb54ecb908a2c5f457033290f5de19c09a"
+                      ],
+    "direct_push_of_requested_commit_attempted":  false,
+    "reason":  "Preflight found divergent histories. A conflict-free merge preserves both without rewriting history.",
+    "integration_worktree":  "C:\\Users\\johnm\\Digisleuth\\cloudop-publication-integration",
+    "changed_paths_relative_to_previous_remote":  [
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/11_BUILD_WITNESS/Build 001 - Expertise Compiler 0.1.0.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/11_BUILD_WITNESS/Business Expertise Compiler.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/11_BUILD_WITNESS/Digisleuth Builds Digisleuth.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/11_BUILD_WITNESS/Expertise Compiler - Candidate Lineage.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/11_BUILD_WITNESS/Founder Investment - Tool Roles.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/.gitattributes",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CLOUDOP_PROJECTION_RECEIPT.json",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Claim and Gate.git-source.json",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Claim and Gate.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Git Lineage.git-source.json",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Git Lineage.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Next Authorized Work.git-source.json",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Next Authorized Work.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Revision 3 Collection.git-source.json",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Revision 3 Collection.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Separate Review.git-source.json",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Separate Review.md",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Start Here.git-source.json",
+                                                      "obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/12_CLOUDOP/CloudOp - Start Here.md"
+                                                  ],
+    "force_used":  false,
+    "push_exit_code":  0,
+    "push_output":  [
+                        "To https://github.com/Technocrat83/digisleuth-general-bios-program.git",
+                        " \t923790dae688c3f2c72eb80671b7c7268972dc9d:refs/heads/general-bios-laboratory-v1\t285089f..923790d",
+                        "Done"
+                    ],
+    "verification_method":  "git ls-remote exact branch plus merge-base ancestry for both parents",
+    "verification_exit_code":  0,
+    "remote_after":  [
+                         "923790dae688c3f2c72eb80671b7c7268972dc9d\trefs/heads/general-bios-laboratory-v1"
+                     ],
+    "observed_remote_commit":  "923790dae688c3f2c72eb80671b7c7268972dc9d",
+    "exact_remote_ref_verified":  true,
+    "requested_commit_is_ancestor":  true,
+    "prior_remote_commit_is_ancestor":  true,
+    "original_vault_unchanged_during_merge":  true,
+    "tested_revision":  null,
+    "controls_and_probes":  "NOT_RUN",
+    "seven_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD",
+    "local_llm_behavior":  "UNESTABLISHED"
+}
