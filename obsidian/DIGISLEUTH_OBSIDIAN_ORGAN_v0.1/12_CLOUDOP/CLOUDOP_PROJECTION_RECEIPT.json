@@ -1,0 +1,102 @@
+{
+    "schema":  "CLOUDOP_OBSIDIAN_PROJECTION_v1",
+    "created_at":  "2026-12-23T20:46:43.8261429-05:00",
+    "vault":  "C:\\Users\\johnm\\digisleuth-general-bios-laboratory\\obsidian\\DIGISLEUTH_OBSIDIAN_ORGAN_v0.1",
+    "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+    "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+    "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "archive_manifest":  "laboratory/cloudop_constellation_pilot/evidence/isolation_record_v3_archive/manifest.json",
+    "archive_manifest_sha256":  "632e1075cfe63c6de83590f1892fc27cddef07ef7caa41328de61735a03a992f",
+    "new_folder":  "12_CLOUDOP",
+    "note_bindings":  [
+                          {
+                              "schema":  "CLOUDOP_OBSIDIAN_GIT_SOURCE_v1",
+                              "note":  "CloudOp - Claim and Gate.md",
+                              "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+                              "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+                              "source_git_path":  "laboratory/cloudop_constellation_pilot/obsidian_routing/CloudOp - Claim and Gate.md",
+                              "source_git_blob":  "51b2835d2b422436d27b8972b4d3a97c3bb3d845",
+                              "sha256":  "a7a00200074e646d8f5e9a8e10ecfa7acf0e15f59b625a65c196d233c7d3189f",
+                              "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+                              "projection_mode":  "EXACT_BYTE_COPY",
+                              "authority_effect":  "NONE"
+                          },
+                          {
+                              "schema":  "CLOUDOP_OBSIDIAN_GIT_SOURCE_v1",
+                              "note":  "CloudOp - Git Lineage.md",
+                              "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+                              "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+                              "source_git_path":  "laboratory/cloudop_constellation_pilot/obsidian_routing/CloudOp - Git Lineage.md",
+                              "source_git_blob":  "25a0ac4748eac86bbae4de7c85f7d54b502f8f1c",
+                              "sha256":  "aa101e3fef9cbf456d1100b86ea6c37bcb3d796254d3060ad155faa59360fb43",
+                              "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+                              "projection_mode":  "EXACT_BYTE_COPY",
+                              "authority_effect":  "NONE"
+                          },
+                          {
+                              "schema":  "CLOUDOP_OBSIDIAN_GIT_SOURCE_v1",
+                              "note":  "CloudOp - Next Authorized Work.md",
+                              "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+                              "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+                              "source_git_path":  "laboratory/cloudop_constellation_pilot/obsidian_routing/CloudOp - Next Authorized Work.md",
+                              "source_git_blob":  "8d72b733c7e83b03a0f25608e4f753f1471f698c",
+                              "sha256":  "09d3093b9acebc3e34fedff0b3bf1dbc2480ed6ce6724e51080b804881bdbb8a",
+                              "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+                              "projection_mode":  "EXACT_BYTE_COPY",
+                              "authority_effect":  "NONE"
+                          },
+                          {
+                              "schema":  "CLOUDOP_OBSIDIAN_GIT_SOURCE_v1",
+                              "note":  "CloudOp - Revision 3 Collection.md",
+                              "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+                              "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+                              "source_git_path":  "laboratory/cloudop_constellation_pilot/obsidian_routing/CloudOp - Revision 3 Collection.md",
+                              "source_git_blob":  "6790ddf7708aae295aa736f6c0e6947209b616cc",
+                              "sha256":  "d51ffb164476ca4d28de1fe9698cd05cbf6588db5808b0f4aa52f079f8ac78e5",
+                              "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+                              "projection_mode":  "EXACT_BYTE_COPY",
+                              "authority_effect":  "NONE"
+                          },
+                          {
+                              "schema":  "CLOUDOP_OBSIDIAN_GIT_SOURCE_v1",
+                              "note":  "CloudOp - Separate Review.md",
+                              "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+                              "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+                              "source_git_path":  "laboratory/cloudop_constellation_pilot/obsidian_routing/CloudOp - Separate Review.md",
+                              "source_git_blob":  "0989b3dbc4be3620d8053be762dba21e6b036d22",
+                              "sha256":  "0b38748e86b112f504114cd68189647a1b2edb72b1c7511fdd8000a30164ab63",
+                              "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+                              "projection_mode":  "EXACT_BYTE_COPY",
+                              "authority_effect":  "NONE"
+                          },
+                          {
+                              "schema":  "CLOUDOP_OBSIDIAN_GIT_SOURCE_v1",
+                              "note":  "CloudOp - Start Here.md",
+                              "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+                              "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+                              "source_git_path":  "laboratory/cloudop_constellation_pilot/obsidian_routing/CloudOp - Start Here.md",
+                              "source_git_blob":  "55d9e98434266861371ed8033b65a2e8dafcdfda",
+                              "sha256":  "735b9457897ec45de695235f5ad1efb81443bfd17e843dc7c130355f9e125bc6",
+                              "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+                              "projection_mode":  "EXACT_BYTE_COPY",
+                              "authority_effect":  "NONE"
+                          }
+                      ],
+    "preexisting_unrelated_status":  [
+                                         " M obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/.obsidian/appearance.json",
+                                         " M obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/.obsidian/workspace.json",
+                                         "?? obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/10_RATIFICATION/MAGUS_APPARATUS_RATIFICATION_v0.1.git-source.json",
+                                         "?? obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/10_RATIFICATION/MAGUS_APPARATUS_RATIFICATION_v0.1.md",
+                                         "?? obsidian/DIGISLEUTH_OBSIDIAN_ORGAN_v0.1/10_RATIFICATION/MAGUS_APPARATUS_RATIFICATION_v0.1.publication.json"
+                                     ],
+    "task_write_scope":  "New 12_CLOUDOP folder only",
+    "tested_revision":  null,
+    "observer_positive_controls":  "NOT_RUN",
+    "isolation_probes":  "NOT_RUN",
+    "seven_probe_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD",
+    "local_llm_behavior":  "UNESTABLISHED",
+    "authority_effect":  "NONE",
+    "secrets_or_raw_observer_material_copied_to_vault":  false,
+    "remote_publication":  "NOT_PERFORMED_BY_THIS_TASK"
+}

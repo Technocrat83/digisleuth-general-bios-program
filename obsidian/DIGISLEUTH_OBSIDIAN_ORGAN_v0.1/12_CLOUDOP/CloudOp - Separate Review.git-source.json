@@ -1,0 +1,12 @@
+{
+    "schema":  "CLOUDOP_OBSIDIAN_GIT_SOURCE_v1",
+    "note":  "CloudOp - Separate Review.md",
+    "source_repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+    "source_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+    "source_git_path":  "laboratory/cloudop_constellation_pilot/obsidian_routing/CloudOp - Separate Review.md",
+    "source_git_blob":  "0989b3dbc4be3620d8053be762dba21e6b036d22",
+    "sha256":  "0b38748e86b112f504114cd68189647a1b2edb72b1c7511fdd8000a30164ab63",
+    "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "projection_mode":  "EXACT_BYTE_COPY",
+    "authority_effect":  "NONE"
+}
