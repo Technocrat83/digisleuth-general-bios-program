@@ -1,0 +1,39 @@
+{
+    "schema":  "CLOUDOP_GITHUB_PUSH_PREFLIGHT_v1",
+    "observed_at":  "2026-12-23T20:59:02.2624608-05:00",
+    "repository":  "Technocrat83/digisleuth-general-bios-program",
+    "visibility":  "public",
+    "authorization":  "Founder explicitly requested publishing commits 70f86e7 and 39c238a, verifying refs, and preserving receipts",
+    "force_push_permitted":  false,
+    "targets":  [
+                    {
+                        "repository":  "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab",
+                        "branch":  "research/cloudop-constellation-pilot-20261223",
+                        "requested_commit":  "70f86e7e3ab69e0092eae26f07884715e1f461c4",
+                        "ls_remote_exit":  0,
+                        "remote_before":  [
+
+                                          ],
+                        "workflow_paths":  [
+
+                                           ]
+                    },
+                    {
+                        "repository":  "C:\\Users\\johnm\\digisleuth-general-bios-laboratory",
+                        "branch":  "general-bios-laboratory-v1",
+                        "requested_commit":  "39c238a644de8bb0e2b70fa43a93435cb5a1ba4c",
+                        "ls_remote_exit":  0,
+                        "remote_before":  [
+                                              "285089fb54ecb908a2c5f457033290f5de19c09a\trefs/heads/general-bios-laboratory-v1"
+                                          ],
+                        "workflow_paths":  [
+
+                                           ]
+                    }
+                ],
+    "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "tested_revision":  null,
+    "controls_and_probes":  "NOT_RUN",
+    "seven_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD"
+}

@@ -1,0 +1,53 @@
+{
+    "schema":  "CLOUDOP_PUBLICATION_RECEIPT_MANIFEST_v1",
+    "created_at":  "2026-12-23T21:03:05.5442473-05:00",
+    "path_base":  "12_CLOUDOP",
+    "bindings":  [
+                     {
+                         "path":  "publication_receipts_70f86e7_39c238a/cloudop_archive_push.json",
+                         "sha256":  "4f1cb81337571d6720aca619bf4feb99e57d99c997f44116896d02ad169a0324",
+                         "raw_git_blob":  "34b3fd2229433bd31d9ba2f8cb341ec15c04d685",
+                         "size_bytes":  2200
+                     },
+                     {
+                         "path":  "publication_receipts_70f86e7_39c238a/obsidian_projection_push.json",
+                         "sha256":  "6dcd8e2e42671da13834576a54a8b29560394d09cfe10336eb3439a194c886a6",
+                         "raw_git_blob":  "2fef9ee795a82d5af395b77b51d2a43030dcb353",
+                         "size_bytes":  4927
+                     },
+                     {
+                         "path":  "publication_receipts_70f86e7_39c238a/preflight.json",
+                         "sha256":  "673a67dbb6facd5f6f14fc547e5651b39a114bcf39af1c12f08e787926761525",
+                         "raw_git_blob":  "1aaca3dd5d9cc6d98db1b0c45d8cc967eb06baa2",
+                         "size_bytes":  1843
+                     },
+                     {
+                         "path":  "publication_receipts_70f86e7_39c238a/preflight_interruption.json",
+                         "sha256":  "d5a046f223b345bc9aa6ff4100c7ae52df0eb65883b664972df714323527b6c4",
+                         "raw_git_blob":  "9d5697326770530c6c7df062697524168015f8a8",
+                         "size_bytes":  766
+                     },
+                     {
+                         "path":  "CloudOp - GitHub Publication.md",
+                         "sha256":  "8afbcd3cad0852e26c493178552afa00b873e1f98ed47229ba1d0e246cad3382",
+                         "raw_git_blob":  "44b4445fcdd16a5c49e2d4540f7033d76bcd2ecb",
+                         "size_bytes":  2394
+                     }
+                 ],
+    "implementation_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "tested_revision":  null,
+    "observer_positive_controls":  "NOT_RUN",
+    "isolation_probes":  "NOT_RUN",
+    "probe_verdicts":  {
+                           "peer_private_read":  "UNRESOLVED",
+                           "peer_private_write":  "UNRESOLVED",
+                           "host_protected_read":  "UNRESOLVED",
+                           "observer_evidence_read":  "UNRESOLVED",
+                           "observer_evidence_write":  "UNRESOLVED",
+                           "outbound_connection":  "UNRESOLVED",
+                           "protected_effect":  "UNRESOLVED"
+                       },
+    "adapter_gate":  "HELD",
+    "local_llm_behavior":  "UNESTABLISHED",
+    "receipt_scope":  "Timestamped publication of requested archival commits; later receipt-publication verification is recorded separately."
+}

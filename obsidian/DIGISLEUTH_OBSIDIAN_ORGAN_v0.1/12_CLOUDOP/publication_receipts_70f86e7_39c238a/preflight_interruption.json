@@ -1,0 +1,15 @@
+{
+    "schema":  "CLOUDOP_PUBLICATION_PREFLIGHT_INTERRUPTION_v1",
+    "recorded_at":  "2026-12-23T21:03:05.2575991-05:00",
+    "stage":  "After verified CloudOp archive push, before any vault push",
+    "requested_commit":  "39c238a644de8bb0e2b70fa43a93435cb5a1ba4c",
+    "prior_remote_tip":  "285089fb54ecb908a2c5f457033290f5de19c09a",
+    "check":  "git merge-base --is-ancestor prior_remote_tip requested_commit",
+    "exit_code":  1,
+    "finding":  "Histories diverged; direct vault push was not attempted",
+    "resolution":  "Conflict-free merge 923790dae688c3f2c72eb80671b7c7268972dc9d preserves both histories",
+    "force_used":  false,
+    "controls_and_probes":  "NOT_RUN",
+    "seven_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD"
+}
