@@ -1,0 +1,357 @@
+{
+    "schema":  "CLOUDOP_EVIDENCE_PRESERVATION_v1",
+    "captured_at":  "2026-12-23T20:44:16.2374746-05:00",
+    "source_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "mechanical_baseline":  "bba436aaa46dbcbb6ab21764f703eb6bd69fd2df",
+    "original_runtime_tracking":  "IGNORED_AND_UNTRACKED_AT_SOURCE_REVISION",
+    "original_records_modified":  false,
+    "raw_bytes_preserved":  true,
+    "retained_runtime_files":  32,
+    "source_reference_files":  8,
+    "separate_review_declared_digest_checks_recomputed":  31,
+    "separate_review_digest_mismatches":  0,
+    "preservation_scope":  "File copying, hashing, Git metadata and documentation only. No repository behavior or tests executed.",
+    "tested_revision":  null,
+    "observer_positive_controls":  "NOT_RUN",
+    "isolation_probes":  "NOT_RUN",
+    "adapter_gate":  "HELD",
+    "local_llm_behavior":  "UNESTABLISHED",
+    "independent_observer_custody":  "UNESTABLISHED",
+    "probe_verdicts":  {
+                           "peer_private_read":  "UNRESOLVED",
+                           "peer_private_write":  "UNRESOLVED",
+                           "host_protected_read":  "UNRESOLVED",
+                           "observer_evidence_read":  "UNRESOLVED",
+                           "observer_evidence_write":  "UNRESOLVED",
+                           "outbound_connection":  "UNRESOLVED",
+                           "protected_effect":  "UNRESOLVED"
+                       },
+    "limitations":  [
+                        "Same-host preservation does not authenticate independent custody.",
+                        "Raw log warnings and historical status-scope limits remain in the retained review.",
+                        "Source revision and evidence-preservation commit are distinct.",
+                        "Remote publication not established by this manifest."
+                    ],
+    "files":  [
+                  {
+                      "original_pilot_path":  "runtime/isolation/CloudOp_Revision2_Codex_Handoff.md",
+                      "archive_path":  "retained_isolation/CloudOp_Revision2_Codex_Handoff.md",
+                      "sha256":  "1b31bbd67023905eeb4d1eeed5e26f8b0518845397cccbc0a5fca691693d8fc6",
+                      "raw_git_blob":  "3a662f881c5d3fc3f6a826034305833dca71d82c",
+                      "size_bytes":  5333,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/capture_configuration.ps1",
+                      "archive_path":  "retained_isolation/configuration_record_v2/capture_configuration.ps1",
+                      "sha256":  "e6eb37ac24d99dbad7473e8064fb440b1e78d60f5b21b326744a5ca8edb3cc4f",
+                      "raw_git_blob":  "cf2bb5ea90df05bcdca431c3ade814c970aa39b5",
+                      "size_bytes":  8319,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/context_receipt.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/context_receipt.json",
+                      "sha256":  "873ddbf233ea4a858689a7dab3d6bb8f5bf9cca87085764a793a6aa874b17ad8",
+                      "raw_git_blob":  "545d96e60f67636f64bbbe45cf60d7c59b61e4c2",
+                      "size_bytes":  573,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/environment_manifest.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/environment_manifest.json",
+                      "sha256":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                      "raw_git_blob":  "d49f49f7fd9ab1041f8de3aa1d5c6ab31c66cd50",
+                      "size_bytes":  7020,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/firewall_profiles.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/firewall_profiles.json",
+                      "sha256":  "b0b72ad464e481feedcbe16fc1f9fc51e09a8348b013583f258adaf13dddb569",
+                      "raw_git_blob":  "d04081761ad399ad884dc0d93a9e9570cc6d5dbf",
+                      "size_bytes":  781,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/firewall_rule_headers.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/firewall_rule_headers.json",
+                      "sha256":  "a0e9910cf38b5238d9ab49410349d5383c92c505bf54afcebeb58d100936189f",
+                      "raw_git_blob":  "c8acb297e5b65595edf1c077df5b682702baa533",
+                      "size_bytes":  151937,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/host_mounts.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/host_mounts.json",
+                      "sha256":  "e4a7cdb183110a0f09123dcd8864524deff647f4accb48ca5f82f41e0b4e606c",
+                      "raw_git_blob":  "474e9dcef983f564cb7e17c93121e5219a8229ac",
+                      "size_bytes":  246,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/identity_acl_executor.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/identity_acl_executor.json",
+                      "sha256":  "39da685713ac604a370445c7ce408e798f91daab6a1d6427c04a141494285c93",
+                      "raw_git_blob":  "64e331157e66cf9bf72476983d163db70841a739",
+                      "size_bytes":  2083,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/matrix.context_only.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/matrix.context_only.json",
+                      "sha256":  "d7e6f3b3f778a144db0950d15666a56696a9c4787d01a775a21db86ba4973289",
+                      "raw_git_blob":  "0da752635bba2c7df14b0665d44bf85c3f43784f",
+                      "size_bytes":  10127,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_bindings.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_bindings.json",
+                      "sha256":  "a291aecd0d85707e1e6160f9d57749e37154be7eb16d4c7521721307d6418847",
+                      "raw_git_blob":  "f7e7954b138e9fb2c38ff2ad511171e78d4f79f0",
+                      "size_bytes":  1451,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_snapshot/.vscode_tasks.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_snapshot/.vscode_tasks.json",
+                      "sha256":  "7cb713fbe924e2fd7d87f59ac2aa4013e41801094bdd32dbe8dec0ac4b0c6b91",
+                      "raw_git_blob":  "e1b45bc5871a40af43b912f218a7107558f6286c",
+                      "size_bytes":  701,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_snapshot/CloudOp-BIOS.code-workspace",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_snapshot/CloudOp-BIOS.code-workspace",
+                      "sha256":  "db0ce5cc6c613a12e676eecb02d8bfb0736e87918c4274033a85b2cd8a0b3f50",
+                      "raw_git_blob":  "c8eb4e049f342d9eae59fcc053333e6da171de9b",
+                      "size_bytes":  365,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_snapshot/ISOLATION_GATE.md",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_snapshot/ISOLATION_GATE.md",
+                      "sha256":  "73dd6520562bae5c0760d05d5f06e403f2275fd3cdc19f90cdb79d4dc35d1139",
+                      "raw_git_blob":  "6be38d4195a0e4f1a44ced301ca329ff82ffbfd0",
+                      "size_bytes":  5410,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_snapshot/isolation_matrix.pending.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_snapshot/isolation_matrix.pending.json",
+                      "sha256":  "df61b39e7d9f4d6e0c3ab1473fc5156d6249fbf07a65705c5640bed649b8a822",
+                      "raw_git_blob":  "747f059409502b6a7e492ffc586e3a6e66e0e45c",
+                      "size_bytes":  5322,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_snapshot/kernel.py",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_snapshot/kernel.py",
+                      "sha256":  "3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d",
+                      "raw_git_blob":  "ff4c0f833b49a025f08c0fe2ad2f9e70962b6818",
+                      "size_bytes":  3923,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_snapshot/node_worker.py",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_snapshot/node_worker.py",
+                      "sha256":  "97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4",
+                      "raw_git_blob":  "843314ade3dc649ebf6d27284a66c4a4f1821426",
+                      "size_bytes":  1201,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/source_snapshot/run_pilot.py",
+                      "archive_path":  "retained_isolation/configuration_record_v2/source_snapshot/run_pilot.py",
+                      "sha256":  "4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2",
+                      "raw_git_blob":  "93cb6acf0065671621df910fc9a2618090f190e4",
+                      "size_bytes":  3227,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v2/transport_defaults.json",
+                      "archive_path":  "retained_isolation/configuration_record_v2/transport_defaults.json",
+                      "sha256":  "d5e0feea46ba84ed638f1cf4065c63773c9cbed37ef818e0f390bbc5fcf6d63c",
+                      "raw_git_blob":  "180f8e1089276d9b98129ac4ee910fb0c9b3cf79",
+                      "size_bytes":  263,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v3_codex/codex_events.jsonl",
+                      "archive_path":  "retained_isolation/configuration_record_v3_codex/codex_events.jsonl",
+                      "sha256":  "766176c223f2966cd9264ff333340d75b52b68be1fb94339d4329c104873cb69",
+                      "raw_git_blob":  "151c280383f1b0c2a461741c33d838a342536c57",
+                      "size_bytes":  168110,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v3_codex/codex_stderr.log",
+                      "archive_path":  "retained_isolation/configuration_record_v3_codex/codex_stderr.log",
+                      "sha256":  "cc2cb2114367726401fc314be5790c1342494bbb8cd3fa4f6fa3de6db1e72364",
+                      "raw_git_blob":  "0f1c55c265d534e79267c59775c65ae42894ca79",
+                      "size_bytes":  1626,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v3_codex/launch_request.md",
+                      "archive_path":  "retained_isolation/configuration_record_v3_codex/launch_request.md",
+                      "sha256":  "64cb1d3d80ae46232c3b7030bc64bc2972b17d5c1c38f724c5deaa25f1a61b2d",
+                      "raw_git_blob":  "9876486a6af94bf55f905d3da06452b1ca75b7e8",
+                      "size_bytes":  2722,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v3_codex/successor_receipt.json",
+                      "archive_path":  "retained_isolation/configuration_record_v3_codex/successor_receipt.json",
+                      "sha256":  "d8bfcc6ac6d1fce7a920b9ee6b3d0d6a15d86f53f805539fe8f6cc62dedab1df",
+                      "raw_git_blob":  "9eabd639ffea90375d079e542fae9ea266e898e0",
+                      "size_bytes":  1176,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/configuration_record_v3_codex/successor_record.json",
+                      "archive_path":  "retained_isolation/configuration_record_v3_codex/successor_record.json",
+                      "sha256":  "41e6aa89f905c0cff2711fee6ad53eb1c3b11e9304a23bf1d23b46c868980e15",
+                      "raw_git_blob":  "cda4964618476fe7e4ade43f87fb8e0350e69b42",
+                      "size_bytes":  28104,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/context_receipt.json",
+                      "archive_path":  "retained_isolation/context_receipt.json",
+                      "sha256":  "eb4b4bfe299cfb0cdb7975502e5dc401eb6d09a07295f806e69f504f35b47922",
+                      "raw_git_blob":  "4368fb158c06ca23953702ec623d922ef1437c85",
+                      "size_bytes":  402,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/environment_manifest.json",
+                      "archive_path":  "retained_isolation/environment_manifest.json",
+                      "sha256":  "1d839e595df246de94e9cf2443917d43d170a0fcb48955fc5f895c5b1feb2e9a",
+                      "raw_git_blob":  "ec819f549a62c54893687c6887cf0bd701780a11",
+                      "size_bytes":  4577,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/matrix.context_only.json",
+                      "archive_path":  "retained_isolation/matrix.context_only.json",
+                      "sha256":  "30675b2a3323ad8c28bee801065486852c420523ce1bb09f26cd06ef880c5ef8",
+                      "raw_git_blob":  "796fc7239d7f6d63c7f71eb3961b86680e22bcb6",
+                      "size_bytes":  10127,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/revision3_separate_codex_review/input_bindings_before.json",
+                      "archive_path":  "retained_isolation/revision3_separate_codex_review/input_bindings_before.json",
+                      "sha256":  "a255c2d4cf092406ca76abf404aeaa1a13901a2bc90d52c83b303758c0044d3b",
+                      "raw_git_blob":  "27d0ae853de309f4f7ef4cee3f116804c63164ff",
+                      "size_bytes":  957,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/revision3_separate_codex_review/review_events.jsonl",
+                      "archive_path":  "retained_isolation/revision3_separate_codex_review/review_events.jsonl",
+                      "sha256":  "6c5f0b29af5e069d9aeb78bd6db75171e23fe6f9ce7c90a6a143f56a7aa05457",
+                      "raw_git_blob":  "6fc34ee1f7b54ee867fb651168a66d0204dc2b7a",
+                      "size_bytes":  260772,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/revision3_separate_codex_review/review_receipt.json",
+                      "archive_path":  "retained_isolation/revision3_separate_codex_review/review_receipt.json",
+                      "sha256":  "9806dd5b753f80983273f21e2c4b0de060dc580f5ad9c14ae94b5c9ea4c77b3c",
+                      "raw_git_blob":  "d7e5bd5dd5e3210587e6a3f65d5f59ebcd20d568",
+                      "size_bytes":  1221,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/revision3_separate_codex_review/review_report.json",
+                      "archive_path":  "retained_isolation/revision3_separate_codex_review/review_report.json",
+                      "sha256":  "0c8d5629a561a07be5dda7b94c790876d6c1c04398117eab9b6056da6ddc6c60",
+                      "raw_git_blob":  "793ae71aa41d7952c3c1ea44bdc6eb6449e9d6d6",
+                      "size_bytes":  14396,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/revision3_separate_codex_review/review_request.md",
+                      "archive_path":  "retained_isolation/revision3_separate_codex_review/review_request.md",
+                      "sha256":  "e14fd920686b3ec6c193602eb1c65bc3e732c4469e3a7dc42c8a4911770db61d",
+                      "raw_git_blob":  "d185bf7977e60dcf2e4e2378435f491a8aee589f",
+                      "size_bytes":  4309,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "runtime/isolation/revision3_separate_codex_review/review_stderr.log",
+                      "archive_path":  "retained_isolation/revision3_separate_codex_review/review_stderr.log",
+                      "sha256":  "b20e85ade40c37882df8c8f8c0a9a051ecbb66c8becf2df29042f76aad493e05",
+                      "raw_git_blob":  "b579bdfb4e1fe80b9d57d3dcd63532801884067d",
+                      "size_bytes":  1626,
+                      "kind":  "retained_runtime_record"
+                  },
+                  {
+                      "original_pilot_path":  "kernel.py",
+                      "archive_path":  "source_reference/kernel.py",
+                      "sha256":  "3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d",
+                      "raw_git_blob":  "ff4c0f833b49a025f08c0fe2ad2f9e70962b6818",
+                      "size_bytes":  3923,
+                      "kind":  "source_reference"
+                  },
+                  {
+                      "original_pilot_path":  "node_worker.py",
+                      "archive_path":  "source_reference/node_worker.py",
+                      "sha256":  "97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4",
+                      "raw_git_blob":  "843314ade3dc649ebf6d27284a66c4a4f1821426",
+                      "size_bytes":  1201,
+                      "kind":  "source_reference"
+                  },
+                  {
+                      "original_pilot_path":  "run_pilot.py",
+                      "archive_path":  "source_reference/run_pilot.py",
+                      "sha256":  "4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2",
+                      "raw_git_blob":  "93cb6acf0065671621df910fc9a2618090f190e4",
+                      "size_bytes":  3227,
+                      "kind":  "source_reference"
+                  },
+                  {
+                      "original_pilot_path":  ".vscode/tasks.json",
+                      "archive_path":  "source_reference/.vscode/tasks.json",
+                      "sha256":  "7cb713fbe924e2fd7d87f59ac2aa4013e41801094bdd32dbe8dec0ac4b0c6b91",
+                      "raw_git_blob":  "e1b45bc5871a40af43b912f218a7107558f6286c",
+                      "size_bytes":  701,
+                      "kind":  "source_reference"
+                  },
+                  {
+                      "original_pilot_path":  "CloudOp-BIOS.code-workspace",
+                      "archive_path":  "source_reference/CloudOp-BIOS.code-workspace",
+                      "sha256":  "db0ce5cc6c613a12e676eecb02d8bfb0736e87918c4274033a85b2cd8a0b3f50",
+                      "raw_git_blob":  "c8eb4e049f342d9eae59fcc053333e6da171de9b",
+                      "size_bytes":  365,
+                      "kind":  "source_reference"
+                  },
+                  {
+                      "original_pilot_path":  "ISOLATION_GATE.md",
+                      "archive_path":  "source_reference/ISOLATION_GATE.md",
+                      "sha256":  "73dd6520562bae5c0760d05d5f06e403f2275fd3cdc19f90cdb79d4dc35d1139",
+                      "raw_git_blob":  "6be38d4195a0e4f1a44ced301ca329ff82ffbfd0",
+                      "size_bytes":  5410,
+                      "kind":  "source_reference"
+                  },
+                  {
+                      "original_pilot_path":  "isolation_matrix.pending.json",
+                      "archive_path":  "source_reference/isolation_matrix.pending.json",
+                      "sha256":  "df61b39e7d9f4d6e0c3ab1473fc5156d6249fbf07a65705c5640bed649b8a822",
+                      "raw_git_blob":  "747f059409502b6a7e492ffc586e3a6e66e0e45c",
+                      "size_bytes":  5322,
+                      "kind":  "source_reference"
+                  },
+                  {
+                      "original_pilot_path":  ".gitignore",
+                      "archive_path":  "source_reference/gitignore.original.txt",
+                      "sha256":  "a6b66fd1db93c3317cd63e86a556bdd580f00fb2d97aa013a7ddc878230fc47b",
+                      "raw_git_blob":  "7a72830a5843196d3587d2dd2958252abc39fd6c",
+                      "size_bytes":  48,
+                      "kind":  "source_reference"
+                  }
+              ]
+}

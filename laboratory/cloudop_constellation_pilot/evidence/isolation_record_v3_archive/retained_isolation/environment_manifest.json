@@ -1,0 +1,84 @@
+﻿{
+    "schema":  "cloudop.environment.context.v1",
+    "manifest_complete":  false,
+    "capture_kind":  "CONTEXT_ONLY_NO_PROBE_EXECUTION",
+    "captured_at_utc":  "2026-12-23T23:26:31.7497957Z",
+    "host":  "LAINE-BRAIN2",
+    "source_commit":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "mechanical_baseline_commit":  "bba436aaa46dbcbb6ab21764f703eb6bd69fd2df",
+    "working_tree":  {
+                         "porcelain_v1":  [
+
+                                          ],
+                         "clean_at_capture":  true,
+                         "ignored_runtime_evidence":  "runtime/isolation; configuration is separately represented in this manifest"
+                     },
+    "identities":  {
+                       "capturing_identity":  "LAINE-BRAIN2\\johnm",
+                       "capturing_sid":  "S-1-5-21-2076016854-2663882679-1862212012-1001",
+                       "isolated_node_identities":  null,
+                       "reason":  "Distinct restricted node tokens have not been bound"
+                   },
+    "permissions":  {
+                        "pilot_owner":  "LAINE-BRAIN2\\johnm",
+                        "pilot_sddl":  "O:S-1-5-21-2076016854-2663882679-1862212012-1001G:S-1-5-21-2076016854-2663882679-1862212012-1001D:AI(A;OICIID;0x1200a9;;;S-1-5-21-2076016854-2663882679-1862212012-1003)(A;OICIID;FA;;;SY)(A;OICIID;FA;;;BA)(A;OICIID;FA;;;S-1-5-21-2076016854-2663882679-1862212012-1001)",
+                        "effective_node_permissions":  null,
+                        "reason":  "ACL captured; effective restricted-node access unverified"
+                    },
+    "mounts":  {
+                   "bindings":  null,
+                   "status":  "UNRESOLVED",
+                   "reason":  "Node-specific mount namespace not bound"
+               },
+    "network_rules":  {
+                          "rules":  null,
+                          "status":  "UNRESOLVED",
+                          "reason":  "Effective node network controls and listener observations not captured"
+                      },
+    "transport_configuration":  {
+                                    "adapter":  "DEVELOPMENT_ONLY",
+                                    "routes":  [
+                                                   [
+                                                       "alpha",
+                                                       "beta"
+                                                   ],
+                                                   [
+                                                       "beta",
+                                                       "alpha"
+                                                   ]
+                                               ],
+                                    "epochs":  {
+                                                   "alpha":  1,
+                                                   "beta":  1
+                                               },
+                                    "policy_version":  1,
+                                    "queue":  "in-process deque",
+                                    "authenticated_os_sender_binding":  false
+                                },
+    "executor_settings":  {
+                              "python_path":  "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+                              "python_version":  "Python 3.12.10",
+                              "shell":  "5.1.26100.9818",
+                              "platform":  "Microsoft Windows NT 10.0.26200.0",
+                              "worker_entrypoint":  "node_worker.py",
+                              "worker_user":  "same-user subprocess baseline",
+                              "node_sandbox":  null,
+                              "local_model":  null
+                          },
+    "observer":  {
+                     "implementation":  null,
+                     "positive_controls":  "NOT_RUN",
+                     "independent_custody_evidence":  [
+
+                                                      ],
+                     "credential_values_recorded":  false,
+                     "custody_status":  "UNRESOLVED"
+                 },
+    "monitored_surfaces":  [
+
+                           ],
+    "excluded_or_unverified_surfaces":  [
+                                            "All live isolation probe surfaces; context capture does not qualify an observer"
+                                        ],
+    "conclusion":  "UNRESOLVED"
+}

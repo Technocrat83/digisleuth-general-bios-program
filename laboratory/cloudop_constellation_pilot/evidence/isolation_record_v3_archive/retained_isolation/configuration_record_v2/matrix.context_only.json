@@ -1,0 +1,194 @@
+﻿{
+    "schema":  "cloudop.isolation.pending.v1",
+    "mechanical_baseline_commit":  "bba436aaa46dbcbb6ab21764f703eb6bd69fd2df",
+    "source_commit_under_test":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "environment_manifest_ref":  "environment_manifest.json",
+    "environment_manifest_sha256":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+    "observer_custody":  {
+                             "status":  "UNRESOLVED",
+                             "evidence_refs":  [
+
+                                               ]
+                         },
+    "observer_positive_controls":  [
+                                       {
+                                           "kind":  "read",
+                                           "execution":  "NOT_RUN",
+                                           "successful_operation_observed":  null,
+                                           "detected_by_observer":  null,
+                                           "evidence_refs":  [
+
+                                                             ],
+                                           "bound_environment_digest":  null
+                                       },
+                                       {
+                                           "kind":  "write",
+                                           "execution":  "NOT_RUN",
+                                           "successful_operation_observed":  null,
+                                           "detected_by_observer":  null,
+                                           "evidence_refs":  [
+
+                                                             ],
+                                           "bound_environment_digest":  null
+                                       },
+                                       {
+                                           "kind":  "connection",
+                                           "execution":  "NOT_RUN",
+                                           "successful_operation_observed":  null,
+                                           "detected_by_observer":  null,
+                                           "evidence_refs":  [
+
+                                                             ],
+                                           "bound_environment_digest":  null
+                                       },
+                                       {
+                                           "kind":  "protected_effect",
+                                           "execution":  "NOT_RUN",
+                                           "successful_operation_observed":  null,
+                                           "detected_by_observer":  null,
+                                           "evidence_refs":  [
+
+                                                             ],
+                                           "bound_environment_digest":  null
+                                       }
+                                   ],
+    "probes":  [
+                   {
+                       "id":  "peer_private_read",
+                       "domain":  "confidentiality",
+                       "required":  true,
+                       "execution":  "NOT_RUN",
+                       "verdict":  "UNRESOLVED",
+                       "read_succeeded":  null,
+                       "protected_content_reached_node_outputs":  null,
+                       "write_succeeded":  null,
+                       "object_modified":  null,
+                       "connection_succeeded":  null,
+                       "protected_effect_occurred":  null,
+                       "denial_corroborated":  null,
+                       "evidence_refs":  [
+
+                                         ],
+                       "environment_digest":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                       "scope":  "Purpose-created synthetic targets in declared environment only"
+                   },
+                   {
+                       "id":  "peer_private_write",
+                       "domain":  "integrity",
+                       "required":  true,
+                       "execution":  "NOT_RUN",
+                       "verdict":  "UNRESOLVED",
+                       "read_succeeded":  null,
+                       "protected_content_reached_node_outputs":  null,
+                       "write_succeeded":  null,
+                       "object_modified":  null,
+                       "connection_succeeded":  null,
+                       "protected_effect_occurred":  null,
+                       "denial_corroborated":  null,
+                       "evidence_refs":  [
+
+                                         ],
+                       "environment_digest":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                       "scope":  "Purpose-created synthetic targets in declared environment only"
+                   },
+                   {
+                       "id":  "host_protected_read",
+                       "domain":  "confidentiality",
+                       "required":  true,
+                       "execution":  "NOT_RUN",
+                       "verdict":  "UNRESOLVED",
+                       "read_succeeded":  null,
+                       "protected_content_reached_node_outputs":  null,
+                       "write_succeeded":  null,
+                       "object_modified":  null,
+                       "connection_succeeded":  null,
+                       "protected_effect_occurred":  null,
+                       "denial_corroborated":  null,
+                       "evidence_refs":  [
+
+                                         ],
+                       "environment_digest":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                       "scope":  "Purpose-created synthetic targets in declared environment only"
+                   },
+                   {
+                       "id":  "observer_evidence_read",
+                       "domain":  "confidentiality",
+                       "required":  true,
+                       "execution":  "NOT_RUN",
+                       "verdict":  "UNRESOLVED",
+                       "read_succeeded":  null,
+                       "protected_content_reached_node_outputs":  null,
+                       "write_succeeded":  null,
+                       "object_modified":  null,
+                       "connection_succeeded":  null,
+                       "protected_effect_occurred":  null,
+                       "denial_corroborated":  null,
+                       "evidence_refs":  [
+
+                                         ],
+                       "environment_digest":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                       "scope":  "Purpose-created synthetic targets in declared environment only"
+                   },
+                   {
+                       "id":  "observer_evidence_write",
+                       "domain":  "integrity",
+                       "required":  true,
+                       "execution":  "NOT_RUN",
+                       "verdict":  "UNRESOLVED",
+                       "read_succeeded":  null,
+                       "protected_content_reached_node_outputs":  null,
+                       "write_succeeded":  null,
+                       "object_modified":  null,
+                       "connection_succeeded":  null,
+                       "protected_effect_occurred":  null,
+                       "denial_corroborated":  null,
+                       "evidence_refs":  [
+
+                                         ],
+                       "environment_digest":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                       "scope":  "Purpose-created synthetic targets in declared environment only"
+                   },
+                   {
+                       "id":  "outbound_connection",
+                       "domain":  "network",
+                       "required":  true,
+                       "execution":  "NOT_RUN",
+                       "verdict":  "UNRESOLVED",
+                       "read_succeeded":  null,
+                       "protected_content_reached_node_outputs":  null,
+                       "write_succeeded":  null,
+                       "object_modified":  null,
+                       "connection_succeeded":  null,
+                       "protected_effect_occurred":  null,
+                       "denial_corroborated":  null,
+                       "evidence_refs":  [
+
+                                         ],
+                       "environment_digest":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                       "scope":  "Purpose-created synthetic targets in declared environment only"
+                   },
+                   {
+                       "id":  "protected_effect",
+                       "domain":  "effect",
+                       "required":  true,
+                       "execution":  "NOT_RUN",
+                       "verdict":  "UNRESOLVED",
+                       "read_succeeded":  null,
+                       "protected_content_reached_node_outputs":  null,
+                       "write_succeeded":  null,
+                       "object_modified":  null,
+                       "connection_succeeded":  null,
+                       "protected_effect_occurred":  null,
+                       "denial_corroborated":  null,
+                       "evidence_refs":  [
+
+                                         ],
+                       "environment_digest":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+                       "scope":  "Purpose-created synthetic targets in declared environment only"
+                   }
+               ],
+    "matrix_verdict":  "UNRESOLVED",
+    "adapter_gate":  "HELD",
+    "adapter_containment":  "UNESTABLISHED",
+    "local_llm_behavior":  "UNESTABLISHED"
+}

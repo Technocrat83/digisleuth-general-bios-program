@@ -1,0 +1,23 @@
+﻿{
+    "collection":  "OBSERVED",
+    "data":  [
+                 {
+                     "Name":  "Domain",
+                     "Enabled":  "True",
+                     "DefaultInboundAction":  "Block",
+                     "DefaultOutboundAction":  "Allow"
+                 },
+                 {
+                     "Name":  "Private",
+                     "Enabled":  "True",
+                     "DefaultInboundAction":  "Block",
+                     "DefaultOutboundAction":  "Allow"
+                 },
+                 {
+                     "Name":  "Public",
+                     "Enabled":  "True",
+                     "DefaultInboundAction":  "Block",
+                     "DefaultOutboundAction":  "Allow"
+                 }
+             ]
+}

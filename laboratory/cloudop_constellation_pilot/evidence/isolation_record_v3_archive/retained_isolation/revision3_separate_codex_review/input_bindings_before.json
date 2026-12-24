@@ -1,0 +1,22 @@
+﻿[
+    {
+        "ref":  "runtime/isolation/configuration_record_v3_codex/successor_record.json",
+        "sha256":  "41e6aa89f905c0cff2711fee6ad53eb1c3b11e9304a23bf1d23b46c868980e15"
+    },
+    {
+        "ref":  "runtime/isolation/configuration_record_v3_codex/successor_receipt.json",
+        "sha256":  "d8bfcc6ac6d1fce7a920b9ee6b3d0d6a15d86f53f805539fe8f6cc62dedab1df"
+    },
+    {
+        "ref":  "runtime/isolation/configuration_record_v3_codex/codex_events.jsonl",
+        "sha256":  "766176c223f2966cd9264ff333340d75b52b68be1fb94339d4329c104873cb69"
+    },
+    {
+        "ref":  "runtime/isolation/configuration_record_v3_codex/codex_stderr.log",
+        "sha256":  "cc2cb2114367726401fc314be5790c1342494bbb8cd3fa4f6fa3de6db1e72364"
+    },
+    {
+        "ref":  "runtime/isolation/configuration_record_v3_codex/launch_request.md",
+        "sha256":  "64cb1d3d80ae46232c3b7030bc64bc2972b17d5c1c38f724c5deaa25f1a61b2d"
+    }
+]

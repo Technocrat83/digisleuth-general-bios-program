@@ -1,0 +1,10 @@
+﻿{
+    "source_commit":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "manifest_ref":  "environment_manifest.json",
+    "manifest_sha256":  "1d839e595df246de94e9cf2443917d43d170a0fcb48955fc5f895c5b1feb2e9a",
+    "manifest_complete":  false,
+    "matrix_ref":  "matrix.context_only.json",
+    "isolation_execution":  "NOT_RUN",
+    "verdict":  "UNRESOLVED",
+    "adapter_gate":  "HELD"
+}

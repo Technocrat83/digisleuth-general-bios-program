@@ -1,0 +1,1 @@
+﻿{"adapter": "DEVELOPMENT_ONLY", "routes": [["alpha", "beta"], ["beta", "alpha"]], "epochs": {"alpha": 1, "beta": 1}, "policy_version": 1, "queue": "in-process deque", "pending_count": 0, "observation": "Fresh defaults inspection only; no messages submitted"}

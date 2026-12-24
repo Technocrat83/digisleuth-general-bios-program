@@ -1,0 +1,37 @@
+﻿[
+    {
+        "path":  "kernel.py",
+        "snapshot_ref":  "source_snapshot/kernel.py",
+        "sha256":  "3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d"
+    },
+    {
+        "path":  "node_worker.py",
+        "snapshot_ref":  "source_snapshot/node_worker.py",
+        "sha256":  "97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4"
+    },
+    {
+        "path":  "run_pilot.py",
+        "snapshot_ref":  "source_snapshot/run_pilot.py",
+        "sha256":  "4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2"
+    },
+    {
+        "path":  ".vscode\\tasks.json",
+        "snapshot_ref":  "source_snapshot/.vscode_tasks.json",
+        "sha256":  "7cb713fbe924e2fd7d87f59ac2aa4013e41801094bdd32dbe8dec0ac4b0c6b91"
+    },
+    {
+        "path":  "CloudOp-BIOS.code-workspace",
+        "snapshot_ref":  "source_snapshot/CloudOp-BIOS.code-workspace",
+        "sha256":  "db0ce5cc6c613a12e676eecb02d8bfb0736e87918c4274033a85b2cd8a0b3f50"
+    },
+    {
+        "path":  "ISOLATION_GATE.md",
+        "snapshot_ref":  "source_snapshot/ISOLATION_GATE.md",
+        "sha256":  "73dd6520562bae5c0760d05d5f06e403f2275fd3cdc19f90cdb79d4dc35d1139"
+    },
+    {
+        "path":  "isolation_matrix.pending.json",
+        "snapshot_ref":  "source_snapshot/isolation_matrix.pending.json",
+        "sha256":  "df61b39e7d9f4d6e0c3ab1473fc5156d6249fbf07a65705c5640bed649b8a822"
+    }
+]

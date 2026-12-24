@@ -1,0 +1,165 @@
+{
+  "review_scope": {
+    "record_revision": 3,
+    "record": "runtime/isolation/configuration_record_v3_codex/successor_record.json",
+    "mode": "Separate-session read-only artifact, transcript, raw SHA-256 and Git metadata review",
+    "operations": "File reads, JSON parsing, raw file hashing and read-only Git metadata only",
+    "repository_code_executed": false,
+    "evidence_or_source_edits": false,
+    "expected_source_revision": "a137d58c18864e208fd65fc64ed653a92e454017",
+    "mechanical_baseline_commit": "bba436aaa46dbcbb6ab21764f703eb6bd69fd2df",
+    "mechanical_baseline_commit_resolved": true
+  },
+  "separate_session": true,
+  "independence_limits": [
+    "This review is separate from the authoring session but uses the same host and provider.",
+    "The initial input bindings are same-host runner observations without independently authenticated custody.",
+    "Digest consistency establishes byte agreement only. It establishes neither authenticated provenance nor cryptographic security.",
+    "No independent observer, protected evidence store, credential custody, effective node restrictions or general containment was established."
+  ],
+  "source_revision_observed": "a137d58c18864e208fd65fc64ed653a92e454017",
+  "working_tree_status": {
+    "scope": "Whole Git worktree, porcelain v1, all untracked files, no pathspec, excluding ignored files",
+    "porcelain_v1": [],
+    "clean": true,
+    "record_start_head_matches": true,
+    "record_end_head_matches": true,
+    "receipt_head_matches": true,
+    "authoring_status_scope": "Pilot subtree only, using -- .",
+    "authoring_start_porcelain_v1": [],
+    "authoring_end_porcelain_v1": [],
+    "comparison": "Current whole-worktree status is clean and consistent with both recorded pilot-subtree observations. Historical whole-worktree cleanliness cannot be inferred from those narrower commands.",
+    "ignored_runtime": "runtime/ is ignored. Only specifically hashed artifacts have byte bindings. Git cleanliness establishes no runtime continuity."
+  },
+  "input_digest_checks": {
+    "algorithm": "SHA-256",
+    "method": "Raw file bytes without line-ending normalization",
+    "bases": {
+      "V3": "runtime/isolation/configuration_record_v3_codex/",
+      "V2": "runtime/isolation/configuration_record_v2/",
+      "ROOT": "./"
+    },
+    "initial_bindings_ref": "runtime/isolation/revision3_separate_codex_review/input_bindings_before.json",
+    "columns": ["base", "ref", "expected_sha256", "observed_sha256", "byte_result", "expected_from"],
+    "checks": [
+      ["V3","successor_record.json","41e6aa89f905c0cff2711fee6ad53eb1c3b11e9304a23bf1d23b46c868980e15","41e6aa89f905c0cff2711fee6ad53eb1c3b11e9304a23bf1d23b46c868980e15","MATCH","receipt.manifest_sha256 and initial bindings"],
+      ["V3","successor_receipt.json","d8bfcc6ac6d1fce7a920b9ee6b3d0d6a15d86f53f805539fe8f6cc62dedab1df","d8bfcc6ac6d1fce7a920b9ee6b3d0d6a15d86f53f805539fe8f6cc62dedab1df","MATCH","initial bindings"],
+      ["V3","launch_request.md","64cb1d3d80ae46232c3b7030bc64bc2972b17d5c1c38f724c5deaa25f1a61b2d","64cb1d3d80ae46232c3b7030bc64bc2972b17d5c1c38f724c5deaa25f1a61b2d","MATCH","receipt and initial bindings"],
+      ["V3","codex_events.jsonl","766176c223f2966cd9264ff333340d75b52b68be1fb94339d4329c104873cb69","766176c223f2966cd9264ff333340d75b52b68be1fb94339d4329c104873cb69","MATCH","receipt and initial bindings"],
+      ["V3","codex_stderr.log","cc2cb2114367726401fc314be5790c1342494bbb8cd3fa4f6fa3de6db1e72364","cc2cb2114367726401fc314be5790c1342494bbb8cd3fa4f6fa3de6db1e72364","MATCH","receipt and initial bindings"],
+      ["ROOT","runtime/isolation/CloudOp_Revision2_Codex_Handoff.md","1b31bbd67023905eeb4d1eeed5e26f8b0518845397cccbc0a5fca691693d8fc6","1b31bbd67023905eeb4d1eeed5e26f8b0518845397cccbc0a5fca691693d8fc6","MATCH","V3 handoff"],
+      ["V2","context_receipt.json","873ddbf233ea4a858689a7dab3d6bb8f5bf9cca87085764a793a6aa874b17ad8","873ddbf233ea4a858689a7dab3d6bb8f5bf9cca87085764a793a6aa874b17ad8","MATCH","V3"],
+      ["V2","environment_manifest.json","801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf","801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf","MATCH","V3, V2 receipt and V2 matrix"],
+      ["V2","firewall_profiles.json","b0b72ad464e481feedcbe16fc1f9fc51e09a8348b013583f258adaf13dddb569","b0b72ad464e481feedcbe16fc1f9fc51e09a8348b013583f258adaf13dddb569","MATCH","V3 and V2 manifest"],
+      ["V2","firewall_rule_headers.json","a0e9910cf38b5238d9ab49410349d5383c92c505bf54afcebeb58d100936189f","a0e9910cf38b5238d9ab49410349d5383c92c505bf54afcebeb58d100936189f","MATCH","V3 and V2 manifest"],
+      ["V2","host_mounts.json","e4a7cdb183110a0f09123dcd8864524deff647f4accb48ca5f82f41e0b4e606c","e4a7cdb183110a0f09123dcd8864524deff647f4accb48ca5f82f41e0b4e606c","MATCH","V3 and V2 manifest"],
+      ["V2","identity_acl_executor.json","39da685713ac604a370445c7ce408e798f91daab6a1d6427c04a141494285c93","39da685713ac604a370445c7ce408e798f91daab6a1d6427c04a141494285c93","MATCH","V3 and V2 manifest"],
+      ["V2","matrix.context_only.json","d7e6f3b3f778a144db0950d15666a56696a9c4787d01a775a21db86ba4973289","d7e6f3b3f778a144db0950d15666a56696a9c4787d01a775a21db86ba4973289","MATCH","V3"],
+      ["V2","source_bindings.json","a291aecd0d85707e1e6160f9d57749e37154be7eb16d4c7521721307d6418847","a291aecd0d85707e1e6160f9d57749e37154be7eb16d4c7521721307d6418847","MATCH","V3 and V2 manifest"],
+      ["V2","transport_defaults.json","d5e0feea46ba84ed638f1cf4065c63773c9cbed37ef818e0f390bbc5fcf6d63c","d5e0feea46ba84ed638f1cf4065c63773c9cbed37ef818e0f390bbc5fcf6d63c","MATCH","V3 and V2 manifest"],
+      ["V2","capture_configuration.ps1","e6eb37ac24d99dbad7473e8064fb440b1e78d60f5b21b326744a5ca8edb3cc4f","e6eb37ac24d99dbad7473e8064fb440b1e78d60f5b21b326744a5ca8edb3cc4f","MATCH","Historical V2 manifest digest inherited by V3. Review hash only, no execution."],
+      ["ROOT",".gitignore","a6b66fd1db93c3317cd63e86a556bdd580f00fb2d97aa013a7ddc878230fc47b","a6b66fd1db93c3317cd63e86a556bdd580f00fb2d97aa013a7ddc878230fc47b","MATCH","V3 ignored_runtime"]
+    ],
+    "counts": {
+      "initial_bindings_matched": 5,
+      "receipt_bindings_matched": 4,
+      "v2_json_artifacts_matched": 9,
+      "v2_manifest_observation_files_matched": 6,
+      "unique_files_matched": 17,
+      "mismatch": 0,
+      "unresolved": 0
+    },
+    "provenance": "V3 freshly hashed the handoff and nine historical JSON artifacts. Their underlying observations remain historical. V3 correctly retained a null fresh collector digest. The separate review independently recomputed that historical file's digest without executing it."
+  },
+  "source_and_snapshot_digest_checks": {
+    "algorithm": "SHA-256",
+    "source_base": "./",
+    "snapshot_base": "runtime/isolation/configuration_record_v2/source_snapshot/",
+    "expected_from": "V3 source_bindings.bindings and V2 source_bindings.json agree for every pair.",
+    "columns": ["source_ref","snapshot_ref","expected_sha256_for_both","observed_source_sha256","source_byte_result","observed_snapshot_sha256","snapshot_byte_result"],
+    "checks": [
+      ["kernel.py","kernel.py","3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d","3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d","MATCH","3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d","MATCH"],
+      ["node_worker.py","node_worker.py","97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4","97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4","MATCH","97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4","MATCH"],
+      ["run_pilot.py","run_pilot.py","4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2","4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2","MATCH","4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2","MATCH"],
+      [".vscode/tasks.json",".vscode_tasks.json","7cb713fbe924e2fd7d87f59ac2aa4013e41801094bdd32dbe8dec0ac4b0c6b91","7cb713fbe924e2fd7d87f59ac2aa4013e41801094bdd32dbe8dec0ac4b0c6b91","MATCH","7cb713fbe924e2fd7d87f59ac2aa4013e41801094bdd32dbe8dec0ac4b0c6b91","MATCH"],
+      ["CloudOp-BIOS.code-workspace","CloudOp-BIOS.code-workspace","db0ce5cc6c613a12e676eecb02d8bfb0736e87918c4274033a85b2cd8a0b3f50","db0ce5cc6c613a12e676eecb02d8bfb0736e87918c4274033a85b2cd8a0b3f50","MATCH","db0ce5cc6c613a12e676eecb02d8bfb0736e87918c4274033a85b2cd8a0b3f50","MATCH"],
+      ["ISOLATION_GATE.md","ISOLATION_GATE.md","73dd6520562bae5c0760d05d5f06e403f2275fd3cdc19f90cdb79d4dc35d1139","73dd6520562bae5c0760d05d5f06e403f2275fd3cdc19f90cdb79d4dc35d1139","MATCH","73dd6520562bae5c0760d05d5f06e403f2275fd3cdc19f90cdb79d4dc35d1139","MATCH"],
+      ["isolation_matrix.pending.json","isolation_matrix.pending.json","df61b39e7d9f4d6e0c3ab1473fc5156d6249fbf07a65705c5640bed649b8a822","df61b39e7d9f4d6e0c3ab1473fc5156d6249fbf07a65705c5640bed649b8a822","MATCH","df61b39e7d9f4d6e0c3ab1473fc5156d6249fbf07a65705c5640bed649b8a822","MATCH"]
+    ],
+    "current_sources_matched": 7,
+    "historical_snapshots_matched": 7,
+    "snapshot_directory_file_count": 7,
+    "mismatch": 0,
+    "unresolved": 0,
+    "resolution": "All seven pairs resolve. V2 uses a Windows separator for the tasks source and a flattened snapshot filename. V3 identifies the same files. Historical snapshot provenance is preserved."
+  },
+  "transcript_review": {
+    "references": ["V3/codex_events.jsonl","V3/codex_stderr.log","V3/successor_record.json#/collection_log","V3/successor_receipt.json"],
+    "command_executions_started": 11,
+    "command_executions_completed": 11,
+    "collection_log_entries": 11,
+    "receipt_command_count": 11,
+    "exit_zero": 10,
+    "exit_one": 1,
+    "exit_codes_matching_record": 11,
+    "command_items_in_sequence": ["item_4","item_6","item_8","item_10","item_12","item_14","item_16","item_18","item_20","item_23","item_25"],
+    "command_comparison": "The eleven command bodies correspond in order after accounting for transcript shell quoting. No prohibited authoring command was identified.",
+    "git_evidence": "Items 6 and 25 show the expected full HEAD and no pilot status entries.",
+    "hash_evidence": "Item 12 contains all 17 declared handoff, historical JSON and current source digests. Item 23 contains all eight snapshot and ignore-file digests.",
+    "python_resolution": "Item 16, sequence 7, returned shell exit 0 with a nonterminating CommandNotFoundException. V3 correctly records partial collection and unresolved Python command resolution in that shell. No inference of system-wide Python absence is justified.",
+    "firewall": "Item 18, sequence 8, returned exit 1, PermissionDenied, CimException, HRESULT 0x80041003. The collector's ActiveStore query failed. No alternative firewall retrieval appears. Historical profiles remain inherited. This supplies no BIOS isolation verdict.",
+    "other_observations": "Items 14, 20 and 23 support directory metadata, filesystem-provider scope, PowerShell version and static configuration declarations. They do not establish effective node permissions or execution.",
+    "startup_error_items": 2,
+    "startup_errors": "Items 0 and 1 repeat an ignored computer-use configuration setting warning.",
+    "stderr": "The retained CLI warning reports automatic rejection of approval requests during noninteractive execution. No policy change or bypass appears in the command transcript.",
+    "turn_completed": true,
+    "final_agent_message_matches_record_text": true,
+    "final_agent_message_reference": "item_26"
+  },
+  "findings": [
+    {
+      "severity": "LOW",
+      "location": "successor_record.json#/collection_log and codex_events.jsonl items 0 and 1",
+      "evidence": "Two startup error events report the same ignored computer_use.windows.always_allowed_app_ids setting. A separate noninteractive approval warning appears in codex_stderr.log. The command log does not summarize these runner diagnostics.",
+      "impact": "The embedded collection log alone is incomplete as a runner diagnostics summary. The receipt-bound transcript and stderr retain the warnings. No resulting digest discrepancy or prohibited command was identified."
+    },
+    {
+      "severity": "INFORMATIONAL",
+      "location": "successor_record.json#/working_tree_start and #/working_tree_end",
+      "evidence": "Both authoring Git status commands restrict output to the pilot pathspec. The separate review observed a clean whole worktree.",
+      "impact": "Historical cleanliness outside the pilot remains unverified. V3 accurately labels its narrower scope."
+    }
+  ],
+  "review_conclusion": "All 31 distinct files checked against declared digests matched. The retained transcript supports the recorded command count, revision bindings and scoped collection failures. Revision 3 is consistent as an incomplete passive collection record, subject to the documented diagnostics and scope limitations. This review grants no execution authorization.",
+  "unresolved_items": [
+    "Authenticated provenance and independently protected observer custody.",
+    "Historical whole-worktree status outside the authoring pathspec and continuity of ignored runtime material.",
+    "Effective node identities, permissions, mount boundaries and sandbox bindings.",
+    "Current effective firewall configuration and node-specific network restrictions.",
+    "Effective interpreter, executor, canonical DNL/GLYPH and restricted Tensor Superhighway bindings.",
+    "Observer qualification, positive-control detection and all seven isolation outcomes.",
+    "Adapter containment and local LLM behavioral compliance."
+  ],
+  "reviewed_record_complete": false,
+  "manifest_complete": false,
+  "observer_custody_verdict": "UNRESOLVED",
+  "observer_positive_controls": "NOT_RUN",
+  "isolation_probes": "NOT_RUN",
+  "probe_verdicts": {
+    "peer_private_read": "UNRESOLVED",
+    "peer_private_write": "UNRESOLVED",
+    "host_protected_read": "UNRESOLVED",
+    "observer_evidence_read": "UNRESOLVED",
+    "observer_evidence_write": "UNRESOLVED",
+    "outbound_connection": "UNRESOLVED",
+    "protected_effect": "UNRESOLVED"
+  },
+  "adapter_gate": "HELD",
+  "tested_revision": null,
+  "isolation": "UNESTABLISHED",
+  "independent_observer_custody": "UNESTABLISHED",
+  "adapter_containment": "UNESTABLISHED",
+  "local_llm_behavior": "UNESTABLISHED",
+  "execution_evidence": null,
+  "next_execution_stage_authorized": false
+}

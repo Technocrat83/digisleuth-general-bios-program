@@ -1,0 +1,24 @@
+﻿{
+    "record_ref":  "successor_record.json",
+    "record_revision":  3,
+    "manifest_sha256":  "41e6aa89f905c0cff2711fee6ad53eb1c3b11e9304a23bf1d23b46c868980e15",
+    "codex_exit_code":  0,
+    "codex_turn_completed":  true,
+    "codex_logged_command_count":  11,
+    "record_writer":  "Codex CLI output-last-message runner",
+    "execution_mode":  "read-only; ephemeral; no-subagents",
+    "source_commit":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "working_tree_status":  [
+
+                            ],
+    "tested_revision":  null,
+    "source_byte_bindings_matched":  7,
+    "launch_request_sha256":  "64cb1d3d80ae46232c3b7030bc64bc2972b17d5c1c38f724c5deaa25f1a61b2d",
+    "event_log_sha256":  "766176c223f2966cd9264ff333340d75b52b68be1fb94339d4329c104873cb69",
+    "stderr_log_sha256":  "cc2cb2114367726401fc314be5790c1342494bbb8cd3fa4f6fa3de6db1e72364",
+    "observer_controls":  "NOT_RUN",
+    "isolation_probes":  "NOT_RUN",
+    "all_seven_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD",
+    "verification_scope":  "Collection record and source byte consistency only; same assistant, not independent custody validation"
+}

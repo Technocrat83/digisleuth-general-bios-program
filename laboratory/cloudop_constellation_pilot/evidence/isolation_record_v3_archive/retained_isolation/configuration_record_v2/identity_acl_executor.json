@@ -1,0 +1,48 @@
+{
+  "identity": "LAINE-BRAIN2\\johnm",
+  "sid": "S-1-5-21-2076016854-2663882679-1862212012-1001",
+  "acls": [
+    {
+      "path": "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab\\laboratory\\cloudop_constellation_pilot",
+      "owner": "LAINE-BRAIN2\\johnm",
+      "sddl": "O:S-1-5-21-2076016854-2663882679-1862212012-1001G:S-1-5-21-2076016854-2663882679-1862212012-1001D:AI(A;OICIID;0x1200a9;;;S-1-5-21-2076016854-2663882679-1862212012-1003)(A;OICIID;FA;;;SY)(A;OICIID;FA;;;BA)(A;OICIID;FA;;;S-1-5-21-2076016854-2663882679-1862212012-1001)"
+    },
+    {
+      "path": "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab\\laboratory\\cloudop_constellation_pilot\\evidence",
+      "owner": "LAINE-BRAIN2\\johnm",
+      "sddl": "O:S-1-5-21-2076016854-2663882679-1862212012-1001G:S-1-5-21-2076016854-2663882679-1862212012-1001D:AI(A;OICIID;0x1200a9;;;S-1-5-21-2076016854-2663882679-1862212012-1003)(A;OICIID;FA;;;SY)(A;OICIID;FA;;;BA)(A;OICIID;FA;;;S-1-5-21-2076016854-2663882679-1862212012-1001)"
+    },
+    {
+      "path": "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab\\laboratory\\cloudop_constellation_pilot\\runtime\\isolation\\configuration_record_v2",
+      "owner": "LAINE-BRAIN2\\johnm",
+      "sddl": "O:S-1-5-21-2076016854-2663882679-1862212012-1001G:S-1-5-21-2076016854-2663882679-1862212012-1001D:AI(A;OICIID;0x1200a9;;;S-1-5-21-2076016854-2663882679-1862212012-1003)(A;OICIID;FA;;;SY)(A;OICIID;FA;;;BA)(A;OICIID;FA;;;S-1-5-21-2076016854-2663882679-1862212012-1001)"
+    }
+  ],
+  "execution_policies": [
+    {
+      "Scope": 4,
+      "ExecutionPolicy": 5
+    },
+    {
+      "Scope": 3,
+      "ExecutionPolicy": 5
+    },
+    {
+      "Scope": 0,
+      "ExecutionPolicy": 5
+    },
+    {
+      "Scope": 1,
+      "ExecutionPolicy": 5
+    },
+    {
+      "Scope": 2,
+      "ExecutionPolicy": 5
+    }
+  ],
+  "python": "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "python_version": "Python 3.12.10",
+  "powershell_version": "5.1.26100.9818",
+  "windows_version": "Microsoft Windows NT 10.0.26200.0",
+  "capture_utc": "2026-12-23T23:57:16.3167514Z"
+}

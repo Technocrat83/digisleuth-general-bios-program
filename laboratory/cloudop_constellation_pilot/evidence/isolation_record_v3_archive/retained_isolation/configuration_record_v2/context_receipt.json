@@ -1,0 +1,15 @@
+﻿{
+    "record_revision":  2,
+    "exact_revision_to_be_tested":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "tested_revision":  null,
+    "manifest_ref":  "environment_manifest.json",
+    "manifest_sha256":  "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+    "manifest_complete":  false,
+    "retained_observation_files":  6,
+    "source_snapshots":  7,
+    "source_tree_clean":  true,
+    "isolation_execution":  "NOT_RUN",
+    "observer_controls":  "NOT_RUN",
+    "seven_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD"
+}

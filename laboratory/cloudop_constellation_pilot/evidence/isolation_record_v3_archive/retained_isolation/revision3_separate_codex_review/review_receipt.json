@@ -1,0 +1,23 @@
+﻿{
+    "review_report_ref":  "review_report.json",
+    "review_report_sha256":  "0c8d5629a561a07be5dda7b94c790876d6c1c04398117eab9b6056da6ddc6c60",
+    "reviewer_session":  "01a2a5aa-94b4-7fa2-9862-3601dd646cd5",
+    "author_session":  "01a2a59d-7343-77c0-96ec-4fa3ca87eb8a",
+    "distinct_sessions":  true,
+    "review_codex_exit_code":  0,
+    "source_revision":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "working_tree_status":  [
+
+                            ],
+    "five_reviewed_inputs_unchanged":  true,
+    "input_bindings_ref":  "input_bindings_before.json",
+    "input_bindings_sha256":  "a255c2d4cf092406ca76abf404aeaa1a13901a2bc90d52c83b303758c0044d3b",
+    "review_events_sha256":  "6c5f0b29af5e069d9aeb78bd6db75171e23fe6f9ce7c90a6a143f56a7aa05457",
+    "review_stderr_sha256":  "b20e85ade40c37882df8c8f8c0a9a051ecbb66c8becf2df29042f76aad493e05",
+    "review_result":  "Record byte consistency and transcript review only",
+    "independence_limit":  "Separate session on same host/provider; not independent observer custody validation",
+    "all_seven_verdicts":  "UNRESOLVED",
+    "adapter_gate":  "HELD",
+    "tested_revision":  null,
+    "controls_and_probes":  "NOT_RUN"
+}

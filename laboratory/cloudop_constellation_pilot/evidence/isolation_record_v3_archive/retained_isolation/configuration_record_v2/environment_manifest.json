@@ -1,0 +1,121 @@
+﻿{
+    "schema":  "cloudop.environment.observer_record.v2",
+    "record_revision":  2,
+    "host":  "LAINE-BRAIN2",
+    "captured_at_utc":  "2026-12-23T23:59:24.9494807Z",
+    "exact_revision_to_be_tested":  "a137d58c18864e208fd65fc64ed653a92e454017",
+    "tested_revision":  null,
+    "mechanical_baseline_commit":  "bba436aaa46dbcbb6ab21764f703eb6bd69fd2df",
+    "record_status":  "OBSERVED_CONFIGURATION_WITH_UNRESOLVED_EVIDENCE",
+    "manifest_complete":  false,
+    "capture_scope":  "Read-only host configuration; no workers, probes, controls or local model launched",
+    "working_tree":  {
+                         "porcelain_v1":  [
+
+                                          ],
+                         "clean_at_initial_inspection":  true,
+                         "clean_at_final_binding":  true,
+                         "ignored_runtime":  "runtime/isolation; observation and source snapshot bytes retained and digest-bound separately"
+                     },
+    "retained_evidence":  [
+                              {
+                                  "ref":  "identity_acl_executor.json",
+                                  "sha256":  "39da685713ac604a370445c7ce408e798f91daab6a1d6427c04a141494285c93"
+                              },
+                              {
+                                  "ref":  "firewall_profiles.json",
+                                  "sha256":  "b0b72ad464e481feedcbe16fc1f9fc51e09a8348b013583f258adaf13dddb569"
+                              },
+                              {
+                                  "ref":  "host_mounts.json",
+                                  "sha256":  "e4a7cdb183110a0f09123dcd8864524deff647f4accb48ca5f82f41e0b4e606c"
+                              },
+                              {
+                                  "ref":  "firewall_rule_headers.json",
+                                  "sha256":  "a0e9910cf38b5238d9ab49410349d5383c92c505bf54afcebeb58d100936189f"
+                              },
+                              {
+                                  "ref":  "source_bindings.json",
+                                  "sha256":  "a291aecd0d85707e1e6160f9d57749e37154be7eb16d4c7521721307d6418847"
+                              },
+                              {
+                                  "ref":  "transport_defaults.json",
+                                  "sha256":  "d5e0feea46ba84ed638f1cf4065c63773c9cbed37ef818e0f390bbc5fcf6d63c"
+                              },
+                              {
+                                  "ref":  "capture_configuration.ps1",
+                                  "sha256":  "e6eb37ac24d99dbad7473e8064fb440b1e78d60f5b21b326744a5ca8edb3cc4f"
+                              }
+                          ],
+    "source_bindings_ref":  "source_bindings.json",
+    "identities_and_permissions":  {
+                                       "observed_ref":  "identity_acl_executor.json",
+                                       "effective_restricted_node_permissions":  null,
+                                       "verdict":  "UNRESOLVED",
+                                       "reason":  "Observed identity and ACLs do not demonstrate restricted node-token access"
+                                   },
+    "mounts":  {
+                   "host_inventory_ref":  "host_mounts.json",
+                   "node_mount_policy":  null,
+                   "verdict":  "UNRESOLVED"
+               },
+    "network_controls":  {
+                             "profiles_ref":  "firewall_profiles.json",
+                             "enabled_rule_headers_ref":  "firewall_rule_headers.json",
+                             "effective_application_address_port_filter_resolution":  null,
+                             "connectivity_observations":  null,
+                             "node_rule_binding":  null,
+                             "verdict":  "UNRESOLVED"
+                         },
+    "transport":  {
+                      "observed_defaults_ref":  "transport_defaults.json",
+                      "implementation_snapshot_ref":  "source_snapshot/kernel.py",
+                      "canonical_dnl_glyph_binding":  "UNESTABLISHED"
+                  },
+    "executor":  {
+                     "settings_ref":  "identity_acl_executor.json",
+                     "launch_source_ref":  "source_snapshot/run_pilot.py",
+                     "vscode_task_config_ref":  "source_snapshot/.vscode_tasks.json",
+                     "workspace_config_ref":  "source_snapshot/CloudOp-BIOS.code-workspace",
+                     "node_sandbox_binding":  null,
+                     "local_model_binding":  null
+                 },
+    "collector_attempt":  {
+                              "file":  "capture_configuration.ps1",
+                              "execution":  "BLOCKED_BY_WINDOWS_EXECUTION_POLICY",
+                              "observed_error":  "PSSecurityException / UnauthorizedAccess: running scripts is disabled on this system",
+                              "policy_changed":  false,
+                              "fallback":  "Permitted direct read-only host queries; no script-policy override",
+                              "attempted_script_is_not_execution_evidence":  true
+                          },
+    "observer_custody":  {
+                             "independent_observer_binding":  null,
+                             "independent_custody_witness":  null,
+                             "credential_custody_evidence":  null,
+                             "credential_material_recorded":  false,
+                             "observed_record_store_acl_ref":  "identity_acl_executor.json",
+                             "verdict":  "UNRESOLVED"
+                         },
+    "unresolved":  [
+                       "Effective permissions under intended isolated node identities",
+                       "Node-specific mount and filesystem boundary",
+                       "Effective per-node network controls and connection observations",
+                       "Independent observer implementation, custody and credential protection",
+                       "Authorized positive-control execution and independent detection verification",
+                       "All seven isolation probe executions",
+                       "Immediate source/configuration revalidation at actual test time"
+                   ],
+    "positive_controls":  "NOT_RUN",
+    "isolation_execution":  "NOT_RUN",
+    "seven_probe_verdicts":  [
+                                 "UNRESOLVED",
+                                 "UNRESOLVED",
+                                 "UNRESOLVED",
+                                 "UNRESOLVED",
+                                 "UNRESOLVED",
+                                 "UNRESOLVED",
+                                 "UNRESOLVED"
+                             ],
+    "adapter_gate":  "HELD",
+    "local_llm_behavior":  "UNESTABLISHED"
+}

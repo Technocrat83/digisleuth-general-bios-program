@@ -1,0 +1,3296 @@
+﻿{
+    "collection":  "OBSERVED",
+    "scope":  "Enabled ActiveStore rule headers only; effective application, address and port filter resolution UNRESOLVED",
+    "data":  [
+                 {
+                     "Name":  "WFDPRINT-SPOOL-Out-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-SSDPSrv-Out-UDP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-WSDEVNT-Out-TCP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WFDPRINT-SPOOL-In-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-Out-TCP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-PTB-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CDPSvc-Out-UDP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-IPv6-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CDPSvc-WFD-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MDNS-Out-UDP-Domain-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "DeliveryOptimization-UDP-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-PP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-RA-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP4-DUFRAG-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-DHCP-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-DAS-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-DHCPV6-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CDPSvc-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WFDPRINT-SCAN-In-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-FDPHOST-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-RS-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-SSDPSrv-Out-UDP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-SSDPSrv-Out-TCP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-WSDEVNT-In-TCP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-NDS-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-DCOM-In-TCP-NoScope-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-UPnPHost-Out-TCP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-WSDEVNTS-In-TCP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-RAServer-In-TCP-NoScope-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-UPnPHost-In-TCP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LR2-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NVS-FrameServer-In-UDP-NoScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-Enrollment-WinRT-TCP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MDNS-Out-UDP-Public-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "DeliveryOptimization-TCP-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LD-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-DeviceManagement-CertificateInstall-TCP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-Teredo-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-RS-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WirelessDisplay-Infra-In-TCP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-FDRESPUB-WSD-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-GP-LSASS-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-Troubleshooting-HTTP-HTTPS-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-PnrpSvc-UDP-In-EdgeScope-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "DIAL-Protocol-Server-In-TCP-NoScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-FDRESPUB-WSD-Out-UDP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WirelessDisplay-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WirelessDisplay-Out-UDP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-RAServer-Out-TCP-NoScope-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-RA-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-NDA-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-IPHTTPS-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NVS-FrameServer-In-TCP-NoScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-IGMP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-NB_Name-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-PP-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-DNS-Out-UDP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-NB_Datagram-Out-UDP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-Teredo-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NVS-FrameServer-Out-TCP-NoScope",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-NDA-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "AllJoyn-Router-Out-UDP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-DeviceManagement-deviceenroller-TCP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LQ-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-SSDPSrv-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-LLMNR-Out-UDP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-TE-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-SSDPSrv-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CDPSvc-In-UDP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CDPSvc-In-TCP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MDNS-In-UDP-Private-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "AllJoyn-Router-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "ProximityUxHost-Sharing-Out-TCP-NoScope",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-LLMNR-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LR-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WFDPRINT-DAFWSD-Out-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-PTB-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-DHCP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-IPHTTPS-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "AllJoyn-Router-In-TCP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "AllJoyn-Router-In-UDP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-PnrpSvc-UDP-OUT-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LD-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-Unified-Telemetry-Client",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-DU-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WFDPRINT-SCAN-Out-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-NB_Datagram-In-UDP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CDPSvc-WFD-In-TCP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MDNS-Out-UDP-Private-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-NDS-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WFDPRINT-DAFWSD-In-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WirelessDisplay-In-TCP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-IPv6-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-WSDEVNTS-Out-TCP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-SSDPSrv-In-TCP-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "ProximityUxHost-Sharing-In-TCP-NoScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-IGMP-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-GP-NP-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LR2-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-FDPHOST-Out-UDP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LQ-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-DeviceManagement-OmaDmClient-TCP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-LR-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "DIAL-Protocol-Server-HTTPSTR-In-TCP-LocalSubnetScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-DHCPV6-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-ICMP6-TE-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MDNS-In-UDP-Domain-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "RemoteAssistance-In-TCP-EdgeScope-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-UPnP-Out-TCP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "NETDIS-NB_Name-Out-UDP-Active",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "CoreNet-GP-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MDNS-In-UDP-Public-Active",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-QWave-Out-TCP-PlayToScope",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-In-UDP-LocalSubnetScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-Out-UDP-PlayToScope",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-Out-UDP-LocalSubnetScope",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-In-UDP-NoScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-In-RTSP-NoScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-QWave-In-UDP-PlayToScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-QWave-Out-UDP-PlayToScope",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-HTTPSTR-In-TCP-LocalSubnetScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-QWave-In-TCP-PlayToScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-SSDP-Discovery-PlayToScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-Out-UDP-NoScope",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-UPnP-Events-PlayToScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-In-RTSP-LocalSubnetScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-In-UDP-PlayToScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-HTTPSTR-In-TCP-NoScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-HTTPSTR-In-TCP-PlayToScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "PlayTo-In-RTSP-PlayToScope",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-WLANSvc-ASP-CP-Out",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WiFiDirect-KM-Driver-In-TCP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WiFiDirect-KM-Driver-In-UDP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WiFiDirect-KM-Driver-Out-TCP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "WiFiDirect-KM-Driver-Out-UDP",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft-Windows-WLANSvc-ASP-CP-In",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1DE4A6B1-8C7D-456B-ABA5-EE9A4E886193}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{80DC5FFA-4CBC-417C-8A7E-DBBCE7BDD610}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{0FE03D2C-2ADF-4D10-ABBA-5A2AEECE7E66}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{EEC0E7A4-AB2F-4F99-B1B4-EF402312B874}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{87019041-F80A-4E9C-9501-CFC5DB807DE7}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{0B40D1A3-9ED6-4A69-A434-D95A786FE01A}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{2762FEE8-36D5-43BF-94B1-196F98D11EA9}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{C9F44800-3195-423D-BB7E-511B07059397}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{6E3D813E-0288-4F6F-BA74-FD9BBFF40E25}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{B5A9193A-356E-47B0-ABC4-8CC670D5E62D}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{F3EDD9D7-CEC6-4C11-9170-103E4D82721E}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{542A7308-BFDC-479D-90C1-B8F7541619CE}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A7D44D0A-6506-42F6-B04D-813356322416}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{F5B8EBE0-0E7F-4A09-B65B-89F6796FC552}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{71810B13-36E7-4EAC-9912-DBF8201BF23D}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{091A33B1-C926-420F-81C9-788B95EE71E4}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{81A24AAF-0A96-43B1-9B7B-9E81A5ED824D}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{BA4B1042-DA9A-4132-86BF-82A1AFEEA1E5}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{AA0871BE-B952-4901-8227-F9FA70062013}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{B70AD6E3-27CA-4DCA-8F8A-2C641DD119FB}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{C7001678-A908-4EC9-8C59-EA45667062EC}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8CF32AFA-7780-41C2-AFF0-C02E47466BAF}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{9A50B921-D598-4BB0-A1A7-1340E2A75166}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8602007E-1845-45A2-B8FF-0FA6C1B1EAD3}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{B16D4126-EF4D-4BE8-BF82-1339AC1DC733}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{07A10F80-6664-4644-898C-E0FC93527EB6}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{12DA3179-F284-4561-88B6-42C899A0F035}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{FC4BE63B-84B9-40F1-AD04-01C7993E7F7F}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{73301319-1FAB-4FDF-8830-A76AA9497004}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{C4ED410F-957F-41B2-9325-53F8305E680E}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{ADF9F539-BE15-470E-AF50-5E12F9596C88}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1AB6375F-DB3E-4F5D-8308-8E7EE040CD6A}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{3DA61DC3-101E-4557-98B4-6D3655C390BC}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{C2EEC4AA-9977-478F-A2E9-BD6E34931CF3}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{CA479403-4DE8-41C6-BA08-C8FAB658A999}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{7139FF55-2672-4497-8849-F44B449777F2}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{3EA10E36-7AB2-4CBD-8FF1-81DCDDBF61D7}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A1FCF6CE-70BA-4309-AB1C-C119E042E937}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8D30C14D-90F3-49D8-A217-446FA52B2545}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{67091AD9-E644-45F6-863A-F21E92A04C12}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "UDP Query User{5A5E2140-1C8B-4F9B-BA1F-7FA3A3B83E86}C:\\users\\johnm\\appdata\\local\\logmein rescue applet\\lmir14d55001.tmp\\lmi_rescue_srv.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "TCP Query User{1C11FC89-324C-4A2D-9742-72A083AB9E26}C:\\users\\johnm\\appdata\\local\\logmein rescue applet\\lmir14d55001.tmp\\lmi_rescue_srv.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{99F59A7B-BF93-4D0F-83D7-15FCA2DAB27D}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{7CD784D8-CACA-4C5E-A61B-FD9FE44A5407}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8F2AFE2B-8D97-47F9-A20C-D73BCE9718F0}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{E1E98E96-1917-46D2-B7B4-BEDA42E9C874}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8ABD9F87-B3F1-4D14-8A4E-C324B466E010}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{4BC08EAB-D8F7-44A9-9F8B-530C7E0EC10B}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{D33EC88E-AB9F-4708-BDEE-9DA927404E35}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1E9FF55B-0F33-430D-BB34-C319C0F2B608}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{CF00A699-D72F-4D68-B87E-20FB179796EF}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{B120CFCC-E45E-4AD9-913A-0A0F808A70CD}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{57058CDD-5285-4B66-9881-50931F70D3E4}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{AC580BAF-8CC1-4D6C-AFDC-AECAF1F1CC57}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "TCP Query User{FEE4ED5F-16B6-4CDD-BDF1-823F7E94E9D9}C:\\users\\johnm\\appdata\\local\\microsoft\\teams\\current\\teams.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "UDP Query User{A3D52535-B687-479B-9C7E-748707E371B3}C:\\users\\johnm\\appdata\\local\\microsoft\\teams\\current\\teams.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "TCP Query User{FF5B8E46-6DC8-4339-9065-D58F78E805F6}C:\\program files\\windowsapps\\samsungelectronicscoltd.samsungquickshare_1.4.40.0_x64__wyx1vj98g3asy\\win32\\qssystray.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "UDP Query User{93694939-C31F-4C77-9D47-F4ED1BF71638}C:\\program files\\windowsapps\\samsungelectronicscoltd.samsungquickshare_1.4.40.0_x64__wyx1vj98g3asy\\win32\\qssystray.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{08BED571-B9DF-46F8-900B-79ED05CBD840}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{ACF292C6-78BD-472E-809F-F669226AE378}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{AB1DDA0A-B660-4BB3-8568-FEF9D44D0F12}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{39B74B50-7EBA-4AA3-913E-A87200F3AA3F}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{11DE7470-6BA8-406D-BE0C-743A6D45FF45}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "windows_ie_ac_001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.AAD.BrokerPlugin_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.AAD.BrokerPlugin_cw5n1h2txyewy-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.AccountsControl_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Win32WebViewHost_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Win32WebViewHost_cw5n1h2txyewy-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.Apprep.ChxApp_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.CloudExperienceHost_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.CloudExperienceHost_cw5n1h2txyewy-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.ParentalControls_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.PeopleExperienceHost_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.PrintQueueActionCenter_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.XboxGameCallableUI_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.55182690.Taskbar_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.LKG.AccountsService_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.LKG.DesktopSpotlight_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.LKG.DesktopSpotlight_cw5n1h2txyewy-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.LKG.IrisService_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.LKG.RulesEngine_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.LKG.SpeechRuntime_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.LKG.TwinSxS_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Windows.PrintDialog_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "microsoft.windowscommunicationsapps_8wekyb3d8bbwe-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "microsoft.windowscommunicationsapps_8wekyb3d8bbwe-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Messaging_8wekyb3d8bbwe-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Messaging_8wekyb3d8bbwe-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{7B3859C2-A40A-4CD3-B0F1-C633D1CF0961}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{14691259-6C7F-4DA5-B4C5-6A7AAE184261}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.PPIProjection_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.PPIProjection_cw5n1h2txyewy-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.NarratorQuickStart_8wekyb3d8bbwe-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.SkypeApp_kzf8qxf38zg5c-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.SkypeApp_kzf8qxf38zg5c-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "AppUp.IntelGraphicsExperience_8j3eq9eme6ctt-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.People_8wekyb3d8bbwe-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.MixedReality.Portal_8wekyb3d8bbwe-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.56978801.Voiess_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.57058570.Speion_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.57074904.InpApp_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.57074914.Livtop_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.Photon_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.Photon_cw5n1h2txyewy-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.OneConnect_8wekyb3d8bbwe-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.OneConnect_8wekyb3d8bbwe-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungAccount_3c1yjt4zspk6g-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungAccount_3c1yjt4zspk6g-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.XboxIdentityProvider_8wekyb3d8bbwe-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.54792954.Filons_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.58680125.Speion_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.58681517.Voiess_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.58681560.Livtop_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.58683691.InpApp_cw5n1h2txyewy-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungScreenRecording_3c1yjt4zspk6g-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Sidia.LiveWallpaper_wkpx6gdq8qyz8-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.59336768.Speion_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.59337133.Voiess_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.59337145.Livtop_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.59379618.InpApp_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.57242383.Tasbar_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "TCP Query User{0DEB89F9-0AEE-4BAE-814D-9D9AB8481628}C:\\users\\johnm\\appdata\\local\\programs\\antigravity\\antigravity.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "UDP Query User{ECA74FF7-B8B9-464C-BBB5-04EAFFD9FE7A}C:\\users\\johnm\\appdata\\local\\programs\\antigravity\\antigravity.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.GamingApp_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.GamingApp_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.MultiControl_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.MultiControl_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Messaging_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Messaging_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "TCP Query User{593D9C1D-1644-4982-A3FA-50AC273A9F27}C:\\users\\johnm\\appdata\\local\\programs\\microsoft vs code\\code.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "UDP Query User{37172DE2-55BD-41EA-883B-3162A357F0B8}C:\\users\\johnm\\appdata\\local\\programs\\microsoft vs code\\code.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "TCP Query User{AF7E096F-4C67-4FEE-B051-B365CA56C057}C:\\program files\\nodejs\\node.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "UDP Query User{09BDD68B-7D55-4A51-B79A-C58D204F465E}C:\\program files\\nodejs\\node.exe",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{CDB6BC0C-AB84-4A32-9B69-8AD258037155}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.60719890.Voiess_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.60719895.Livtop_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.60719896.Speion_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.60719898.InpApp_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Edge.GameAssist_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{5506828B-76C2-42E8-A314-972E248BBF39}",
+                     "Direction":  "Outbound",
+                     "Action":  "Block",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{AE3C371F-EE6C-42B9-AF41-C1EC059E1901}",
+                     "Direction":  "Outbound",
+                     "Action":  "Block",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{4632760D-D218-46DF-AEAD-BCA56463FB9C}",
+                     "Direction":  "Outbound",
+                     "Action":  "Block",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{5C77E484-5E79-4EEA-AB58-FD654FDBB375}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.BingNews_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{9E868F3E-D805-43F8-8541-FCE2E8B13663}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8F1CB775-8FF5-4D0A-AC6C-80EDBAAA598D}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{57F7C173-8AA9-4ED6-8ED6-E68DAB564585}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{90E84412-8401-449C-9CE4-74AAFF661225}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WidgetsPlatformRuntime_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.SamsungFlux_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.SamsungFlux_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{EAC636A3-56BA-4F96-AD09-411EF0306D28}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{4CAD23E6-CC16-40ED-8193-994C0303C5F4}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsCalculator_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.OOBENetworkCaptivePortal_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "EdgeWebView2-MDNS-In-UDP",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{5B431454-2793-47B5-8B61-CF782B0D4BA3}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{6E9E8EFE-4780-4F03-9BB5-2029CD54AF7D}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{4C554EA7-8CA2-4A87-9DFF-5436F320D825}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{31D05FD6-92D8-4745-A047-F01B06152160}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{2910A651-BF0E-4273-A3BA-23E121CC9F04}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{4076FF21-89B4-404E-BA9F-F1B2EA48A863}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{4E4E92D7-3FCC-4C9A-8B88-B0748FD85D4A}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Copilot_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{6F666128-C49F-4078-87E1-DD51AE311C64}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.PCGallery_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.PCGallery_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.GetHelp_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.ZuneVideo_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.ZuneVideo_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{7A274061-0AB2-4110-928D-97599D6B37BF}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{21DE5D27-B6F2-4BDF-AAAB-510B3ED7A841}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{D5C6404A-7DEE-4CAD-A629-445ABC67EC81}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{819EC91C-2866-43B4-BD30-12F5877D5409}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.60909653.Filons_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.Core_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.Core_cw5n1h2txyewyS-1-5-18-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.OOBE_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.OOBE_cw5n1h2txyewyS-1-5-18-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{C9A237A3-BCE3-421B-B945-91ECF1FEDB6C}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1A8EB2A9-DAB6-4D75-B228-797476F4483B}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{CD3D1FD6-8C93-458A-959D-E4FB797DD7E1}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{325A9250-CF07-403A-AEFA-C8682F49777B}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8ECA080D-949C-49D9-B8B6-9A1F3FABE907}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A64C358E-D576-4D75-AD81-AE51E20AB2FA}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{998502D5-FC72-4666-BB80-DAB30EA58BFE}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{FE3CFFA9-FCFB-421A-973F-56155D341659}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.LiveMessage_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.XboxApp_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungWelcome_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungWelcome_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungRecovery_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.People_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungCarePlusLauncher_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungCloudBluetoothSync_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungCloudBluetoothSync_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Sidia.LiveWallpaper_wkpx6gdq8qyz8S-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.XboxIdentityProvider_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.XboxGameOverlay_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungFree_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SmartSwitchforGalaxyBook_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "AppUp.IntelGraphicsExperience_8j3eq9eme6cttS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.1412377A9806A_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.1412377A9806A_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungSettingsRuntime_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.StudioPlus_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.StudioPlus_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "B0A091E8.CLIPSTUDIOPAINTSTARTforSC_2vfvh2vszw3jwS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungUpdate_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "57540AMZNMobileLLC.AmazonAlexa_22t9g3sebte08S-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "57540AMZNMobileLLC.AmazonAlexa_22t9g3sebte08S-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Whiteboard_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.MixedReality.Portal_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungAccount_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SamsungAccount_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{5EF16F43-1317-4910-B2FF-CD791FC983E5}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A7163B7A-FF71-45DD-9D18-EA40CE43751A}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.XboxGamingOverlay_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.XboxGamingOverlay_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsTerminal_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{CC1085DB-E5BF-4861-A02E-2BE3602AD918}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{201BB246-8666-4389-8DCF-ECB01A23D7BC}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{D9DDBFD9-CCB4-4F99-B2B8-020AFE5076D2}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{C1ECFDA7-4AF4-4251-8DA8-C71F1610A0D3}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{0911716B-8CFB-4873-ACDF-109338051107}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.SamsungQuickShare_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.SamsungQuickShare_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.LockApp_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.LockApp_cw5n1h2txyewyS-1-5-18-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.ShellExperienceHost_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Windows.ShellExperienceHost_cw5n1h2txyewyS-1-5-18-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.61869720.Voiess_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.61869721.Livtop_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.61869722.Speion_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.61869836.InpApp_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.CBS_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.CBS_cw5n1h2txyewyS-1-5-18-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.CoreAI_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.FileExp_cw5n1h2txyewyS-1-5-18-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{41A4AE31-083F-4E5A-A8EC-9397098B5EE0}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{E0F9C8F8-8BA2-48A3-B846-EE718E157235}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{798F2280-EB43-4CC7-AEE2-5420D81767B3}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{B1352854-97FC-47CA-B35D-8D7543F97266}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{F0FB31B9-EA2D-4CE6-88C4-B07B5F235751}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1B73332A-39D0-464E-AB20-DD7755F34DE4}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{D97C5E71-D5EA-4E25-AE60-B66AB38507BF}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1AA2B8BF-2E15-4814-8112-4DA5C0C420E7}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{474CADEA-79C3-4394-9246-2C3BAA5B7D37}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{9CAAFD43-9AB2-4B39-BCBB-D164983968ED}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.OnlineSupportSService_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{3EA019D0-87F7-4791-B5BB-847A4119FD4F}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.6365217CE6EB4_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.PENUP_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.PENUP_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Todos_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Todos_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.SecHealthUI_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.SecHealthUI_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SmartThingsWindows_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCO.LTD.SmartThingsWindows_3c1yjt4zspk6gS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.SamsungNotes_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SAMSUNGELECTRONICSCoLtd.SamsungNotes_wyx1vj98g3asyS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsCamera_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsCamera_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{422499DA-C34A-46F7-A528-1AA1C827CF78}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{0C7A82DF-22DE-4500-82E7-B0A2ECD40562}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A7D2BAC4-F9DA-4420-9E84-0D6913CF2883}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{06F10CBE-46F4-4BA2-B4F9-DE36FDED4612}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{E52065CE-354B-468D-90BE-A2AF9855A8F1}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.BingSearch_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsFeedbackHub_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.DesktopAppInstaller_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.DesktopAppInstaller_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MicrosoftWindows.Client.WebExperience_cw5n1h2txyewyS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.StartExperiencesApp_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsAlarms_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsAlarms_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.OfficePushNotificationUtility_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.Office.ActionsServer_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{8586E365-90B1-4601-8AFD-5D1019307ADE}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.StorePurchaseApp_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.StorePurchaseApp_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsStore_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.WindowsStore_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "DolbyLaboratories.DolbyAccess_rz1tebttyb220S-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "DolbyLaboratories.DolbyAccess_rz1tebttyb220S-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{FAF1AD93-7648-4F67-A935-6DA7CD782AB8}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{2BC1B0B4-AC42-42CF-BC5D-D97FF9B156D4}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A41068A9-A49A-4BA8-9207-CFDC3C341B61}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1E955D59-38DF-421C-A86D-C1032B3588FF}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.BingWeather_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.BingWeather_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.ZuneMusic_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.ZuneMusic_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{60032281-6A9B-41CD-BE44-8962E5D3AF53}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{2CF0EB10-1611-417E-A67E-34D4795127AC}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{D0857156-0BB0-4F62-BED1-28AC4212E4B8}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A8EE99DA-D4D3-4BAB-B9F3-937640C0DEBB}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A16E949D-FF8A-45C5-BBF3-4133CFF5486B}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{1B0FA81D-0081-4FA5-BE61-2C8D66AB49EA}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{58961F2D-492A-4361-9BA9-1A67D0D92B32}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{4101B7E5-B28B-4459-A5A7-2551A24F1F32}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{D233854B-FE4A-42C1-9AEB-441802F1AE47}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{088701C2-1547-4C91-8966-EC43CBA46B35}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{F46459AE-96EB-4E15-90EF-492371A5811A}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{46DE07DC-D64B-4DD2-9E7E-5B44E00A5E4C}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A32F1865-18AA-43FF-A502-D13AE88D4226}",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "SpotifyAB.SpotifyMusic_zpdnekdrzrea0S-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Clipchamp.Clipchamp_yxz26nhyzhsrtS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{B3D38C3F-4692-4127-AC10-4B358A71D4A6}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{C691A47A-3940-4C18-8D45-5B36C4FC5651}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{7D4D5AF4-CCC9-451A-AE15-DCD964C218B8}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{D515C44B-F2AA-49CA-A301-DA3D89C5C86E}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{24BB6385-016C-4327-B08C-07EF2BFAA9A2}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{03FA985B-4A56-4F73-8E30-51DE12DF7A52}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "OpenAI.Codex_2p2nqsd0c76g0S-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{AB0DD93E-6515-401C-9F04-5065ECB29676}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MSTeams_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "MSTeams_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-In-Allow-ServerCapability",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{A0D0833C-AA06-4967-B03D-5616CE297D4F}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{3BAAB4C0-A699-4E80-8EEA-A31CE35B4F61}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{E637B96C-97B8-4D2D-90C1-7907BB628755}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "Microsoft.MicrosoftOfficeHub_8wekyb3d8bbweS-1-5-21-2076016854-2663882679-1862212012-1001-Out-Allow-AllCapabilities",
+                     "Direction":  "Outbound",
+                     "Action":  "Allow",
+                     "Profile":  "Domain, Private, Public",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{97AB6581-3883-4FAC-98BA-D4F2384A2784}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{0F5DF1D3-E1ED-4685-948E-9D8989AA3431}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{B4FE5592-FF32-4E81-9EBF-3F7159865B24}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{867DF726-736C-425A-84BD-D47C2A5B2DBA}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{99D9FC96-1BBA-4352-B4B1-030AFF60AE75}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{E7D1A59D-E543-4E52-8A80-6FEEB006133B}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 },
+                 {
+                     "Name":  "{EBA2A222-9544-4914-A7D8-96C1D7FC0F65}",
+                     "Direction":  "Inbound",
+                     "Action":  "Allow",
+                     "Profile":  "Any",
+                     "PolicyStoreSourceType":  1
+                 }
+             ]
+}

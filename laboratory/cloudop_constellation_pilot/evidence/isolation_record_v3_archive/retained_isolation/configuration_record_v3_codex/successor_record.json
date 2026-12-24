@@ -1,0 +1,543 @@
+{
+  "record_revision": 3,
+  "collection_only": true,
+  "manifest_complete": false,
+  "record_status": "PASSIVE_CONFIGURATION_COLLECTION_WITH_UNRESOLVED_EVIDENCE",
+  "record_path": "runtime/isolation/configuration_record_v3_codex/successor_record.json",
+  "record_persistence": "Final JSON supplied to the designated Codex CLI runner. No filesystem writes performed by the collecting assistant.",
+  "workspace": "C:\\Users\\johnm\\Digisleuth\\cloudop-bios-lab\\laboratory\\cloudop_constellation_pilot",
+  "host": "LAINE-BRAIN2",
+  "collection_start": "2026-12-23T20:15:05.6190375-05:00",
+  "collection_end": "2026-12-23T20:15:58.4851871-05:00",
+  "timestamp_scope": "Local host timestamps bracketing Git binding and subsequent configuration inspection. The handoff was read before the initial timestamp.",
+  "exact_revision_to_be_tested": "a137d58c18864e208fd65fc64ed653a92e454017",
+  "source_commit_observed": "a137d58c18864e208fd65fc64ed653a92e454017",
+  "source_commit_at_end": "a137d58c18864e208fd65fc64ed653a92e454017",
+  "expected_head_matches_start": true,
+  "expected_head_matches_end": true,
+  "head_changed_during_collection": false,
+  "tested_revision": null,
+  "tested_revision_reason": "No execution or testing was authorized or performed.",
+  "mechanical_baseline_commit": "bba436aaa46dbcbb6ab21764f703eb6bd69fd2df",
+  "working_tree_start": {
+    "scope": "Pilot subtree only",
+    "porcelain_v1": [],
+    "untracked_files": "all",
+    "clean": true
+  },
+  "working_tree_end": {
+    "scope": "Pilot subtree only",
+    "porcelain_v1": [],
+    "untracked_files": "all",
+    "clean": true
+  },
+  "ignored_runtime": {
+    "path": "runtime/",
+    "ignore_rule_observed": "runtime/",
+    "gitignore_sha256": "a6b66fd1db93c3317cd63e86a556bdd580f00fb2d97aa013a7ddc878230fc47b",
+    "observed_runtime_children": [
+      "isolation"
+    ],
+    "observed_isolation_children": [
+      "configuration_record_v2",
+      "configuration_record_v3_codex",
+      "CloudOp_Revision2_Codex_Handoff.md",
+      "context_receipt.json",
+      "environment_manifest.json",
+      "matrix.context_only.json"
+    ],
+    "unchanged_runtime_configuration": null,
+    "reason": "Git cleanliness excludes ignored runtime material. Fresh digests bind the specifically enumerated historical artifacts only."
+  },
+  "input_artifacts": {
+    "handoff": {
+      "ref": "runtime/isolation/CloudOp_Revision2_Codex_Handoff.md",
+      "sha256": "1b31bbd67023905eeb4d1eeed5e26f8b0518845397cccbc0a5fca691693d8fc6",
+      "digest_provenance": "FRESH"
+    },
+    "revision_2": {
+      "base_path": "runtime/isolation/configuration_record_v2/",
+      "record_revision": 2,
+      "captured_at_utc": "2026-12-23T23:59:24.9494807Z",
+      "historical_manifest_complete": false,
+      "historical_tested_revision": null,
+      "historical_source_tree_clean": true,
+      "historical_observation_files_reported": 6,
+      "historical_source_snapshots_reported": 7,
+      "digest_algorithm": "SHA-256",
+      "freshly_observed_digests": {
+        "context_receipt.json": "873ddbf233ea4a858689a7dab3d6bb8f5bf9cca87085764a793a6aa874b17ad8",
+        "environment_manifest.json": "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+        "firewall_profiles.json": "b0b72ad464e481feedcbe16fc1f9fc51e09a8348b013583f258adaf13dddb569",
+        "firewall_rule_headers.json": "a0e9910cf38b5238d9ab49410349d5383c92c505bf54afcebeb58d100936189f",
+        "host_mounts.json": "e4a7cdb183110a0f09123dcd8864524deff647f4accb48ca5f82f41e0b4e606c",
+        "identity_acl_executor.json": "39da685713ac604a370445c7ce408e798f91daab6a1d6427c04a141494285c93",
+        "matrix.context_only.json": "d7e6f3b3f778a144db0950d15666a56696a9c4787d01a775a21db86ba4973289",
+        "source_bindings.json": "a291aecd0d85707e1e6160f9d57749e37154be7eb16d4c7521721307d6418847",
+        "transport_defaults.json": "d5e0feea46ba84ed638f1cf4065c63773c9cbed37ef818e0f390bbc5fcf6d63c"
+      },
+      "manifest_sha256_from_historical_receipt": "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+      "fresh_manifest_digest_matches_historical_receipt": true,
+      "collector": {
+        "ref": "capture_configuration.ps1",
+        "sha256_from_historical_manifest": "e6eb37ac24d99dbad7473e8064fb440b1e78d60f5b21b326744a5ca8edb3cc4f",
+        "fresh_sha256": null,
+        "reason": "Blocked collector left untouched. Historical digest retained without fresh collector inspection or execution.",
+        "historical_execution": "BLOCKED_BY_WINDOWS_EXECUTION_POLICY",
+        "historical_error": "PSSecurityException / UnauthorizedAccess: running scripts is disabled on this system",
+        "revision_3_execution": "NOT_RUN",
+        "policy_changed_by_collection": false
+      }
+    }
+  },
+  "source_bindings": {
+    "digest_algorithm": "SHA-256",
+    "source_base": ".",
+    "snapshot_base": "runtime/isolation/configuration_record_v2/source_snapshot/",
+    "snapshot_provenance": "Historical revision-2 retained bytes. Both current source files and historical snapshots were hashed during revision-3 passive inspection.",
+    "bindings": [
+      {
+        "path": "kernel.py",
+        "snapshot_ref": "kernel.py",
+        "sha256": "3758a0276fc551f73dc853d70ff76a5139b39a6c069c8f0ee71298a426184b0d",
+        "fresh_source_and_snapshot_digests_match": true,
+        "role": "Transport and Helm implementation"
+      },
+      {
+        "path": "node_worker.py",
+        "snapshot_ref": "node_worker.py",
+        "sha256": "97fbedcf367d7d82afc6b0a8d1f0baa79e0a0c22fab70e6a93aa254a71aee9d4",
+        "fresh_source_and_snapshot_digests_match": true,
+        "role": "Scripted worker source"
+      },
+      {
+        "path": "run_pilot.py",
+        "snapshot_ref": "run_pilot.py",
+        "sha256": "4d528c1d05fb409a7d77ce1efc58601d6fc9a8ac00b782d03d509d1660df5bf2",
+        "fresh_source_and_snapshot_digests_match": true,
+        "role": "Executor launch source"
+      },
+      {
+        "path": ".vscode/tasks.json",
+        "snapshot_ref": ".vscode_tasks.json",
+        "sha256": "7cb713fbe924e2fd7d87f59ac2aa4013e41801094bdd32dbe8dec0ac4b0c6b91",
+        "fresh_source_and_snapshot_digests_match": true,
+        "role": "Declared task executor configuration"
+      },
+      {
+        "path": "CloudOp-BIOS.code-workspace",
+        "snapshot_ref": "CloudOp-BIOS.code-workspace",
+        "sha256": "db0ce5cc6c613a12e676eecb02d8bfb0736e87918c4274033a85b2cd8a0b3f50",
+        "fresh_source_and_snapshot_digests_match": true,
+        "role": "Workspace interpreter configuration"
+      },
+      {
+        "path": "ISOLATION_GATE.md",
+        "snapshot_ref": "ISOLATION_GATE.md",
+        "sha256": "73dd6520562bae5c0760d05d5f06e403f2275fd3cdc19f90cdb79d4dc35d1139",
+        "fresh_source_and_snapshot_digests_match": true,
+        "role": "Isolation and observer qualification specification"
+      },
+      {
+        "path": "isolation_matrix.pending.json",
+        "snapshot_ref": "isolation_matrix.pending.json",
+        "sha256": "df61b39e7d9f4d6e0c3ab1473fc5156d6249fbf07a65705c5640bed649b8a822",
+        "fresh_source_and_snapshot_digests_match": true,
+        "role": "Pending probe and control declarations"
+      }
+    ],
+    "all_seven_match_revision_2_declared_digests": true,
+    "binding_limit": "Byte agreement does not establish enforcement, runtime configuration continuity, observer independence or execution."
+  },
+  "observations": {
+    "manifest_scope": "Embedded revision-3 environment and custody observations, with retained revision-2 evidence referenced separately.",
+    "identities_and_permissions": {
+      "fresh": {
+        "observed_at": "2026-12-23T20:15:25.2491110-05:00",
+        "collection_identity": "laine-brain2\\codexsandboxoffline",
+        "collection_sid": "S-1-5-21-2076016854-2663882679-1862212012-1004",
+        "identity_source": "whoami /user",
+        "acl_common_to_paths": [
+          ".",
+          "evidence",
+          "runtime/isolation",
+          "runtime/isolation/configuration_record_v2",
+          "runtime/isolation/configuration_record_v3_codex"
+        ],
+        "owner": "LAINE-BRAIN2\\johnm",
+        "are_access_rules_protected": false,
+        "sddl": "O:S-1-5-21-2076016854-2663882679-1862212012-1001G:S-1-5-21-2076016854-2663882679-1862212012-1001D:AI(A;OICIID;0x1200a9;;;S-1-5-21-2076016854-2663882679-1862212012-1003)(A;OICIID;FA;;;SY)(A;OICIID;FA;;;BA)(A;OICIID;FA;;;S-1-5-21-2076016854-2663882679-1862212012-1001)",
+        "observed_inherited_allow_entries": [
+          {
+            "principal": "S-1-5-21-2076016854-2663882679-1862212012-1003",
+            "access_mask": "0x1200a9"
+          },
+          {
+            "principal": "SY",
+            "access_mask": "FA"
+          },
+          {
+            "principal": "BA",
+            "access_mask": "FA"
+          },
+          {
+            "principal": "S-1-5-21-2076016854-2663882679-1862212012-1001",
+            "access_mask": "FA"
+          }
+        ]
+      },
+      "inherited_revision_2": {
+        "ref": "runtime/isolation/configuration_record_v2/identity_acl_executor.json",
+        "capture_utc": "2026-12-23T23:57:16.3167514Z",
+        "identity": "LAINE-BRAIN2\\johnm",
+        "sid": "S-1-5-21-2076016854-2663882679-1862212012-1001",
+        "acl_paths": [
+          ".",
+          "evidence",
+          "runtime/isolation/configuration_record_v2"
+        ],
+        "shared_paths_have_same_observed_sddl": true
+      },
+      "collection_identity_differs_from_revision_2": true,
+      "declared_node_identities": null,
+      "effective_restricted_node_permissions": null,
+      "effective_node_token_binding": null,
+      "independent_permission_observation": null,
+      "reason": "No intended isolated node identity or effective access binding was established. The collection account and directory ACLs do not establish node permissions.",
+      "verdict": "UNRESOLVED"
+    },
+    "mounts": {
+      "fresh": {
+        "observed_at": "2026-12-23T20:15:47.9026719-05:00",
+        "filesystem_provider_drives": [
+          {
+            "name": "C",
+            "root": "C:\\"
+          }
+        ],
+        "scope": "PowerShell filesystem provider visible to the collection session",
+        "complete_host_volume_inventory": null,
+        "reason": "The provider listing does not establish complete host volume or mount-point configuration."
+      },
+      "inherited_revision_2": {
+        "ref": "runtime/isolation/configuration_record_v2/host_mounts.json",
+        "mounts": [
+          {
+            "directory": "C:\\",
+            "volume": "\\\\?\\Volume{9b678944-580e-42cc-89ad-471fa2594cb9}\\"
+          }
+        ]
+      },
+      "node_mount_policy": null,
+      "effective_node_filesystem_boundary": null,
+      "independent_mount_observation": null,
+      "reason": "No node-specific mount binding was identified in the inspected pilot configuration. No node filesystem access was attempted.",
+      "verdict": "UNRESOLVED"
+    },
+    "network_controls": {
+      "fresh": {
+        "observed_at": "2026-12-23T20:15:39.1709601-05:00",
+        "active_store_profiles": null,
+        "collection_result": "ACCESS_DENIED",
+        "error": "Get-NetFirewallProfile returned PermissionDenied, CimException, HRESULT 0x80041003.",
+        "route_stopped": true,
+        "enabled_rule_headers": null,
+        "reason": "The firewall configuration route was stopped on denial. No alternative retrieval or privilege change was attempted."
+      },
+      "inherited_revision_2": {
+        "profiles_ref": "runtime/isolation/configuration_record_v2/firewall_profiles.json",
+        "enabled_rule_headers_ref": "runtime/isolation/configuration_record_v2/firewall_rule_headers.json",
+        "profiles": [
+          {
+            "name": "Domain",
+            "enabled": true,
+            "default_inbound_action": "Block",
+            "default_outbound_action": "Allow"
+          },
+          {
+            "name": "Private",
+            "enabled": true,
+            "default_inbound_action": "Block",
+            "default_outbound_action": "Allow"
+          },
+          {
+            "name": "Public",
+            "enabled": true,
+            "default_inbound_action": "Block",
+            "default_outbound_action": "Allow"
+          }
+        ],
+        "rule_headers_scope": "Historical retained artifact digest observed. Rule contents were not freshly evaluated."
+      },
+      "effective_application_address_port_filter_resolution": null,
+      "node_rule_binding": null,
+      "connectivity_observations": null,
+      "independent_network_observation": null,
+      "reason": "Current effective rules and node-specific restrictions are unavailable. No connections or probes were authorized.",
+      "verdict": "UNRESOLVED"
+    },
+    "transport": {
+      "fresh_static_declarations": {
+        "source_ref": "kernel.py",
+        "retained_source_ref": "runtime/isolation/configuration_record_v2/source_snapshot/kernel.py",
+        "implementation_status": "DEVELOPMENT_ONLY",
+        "routes": [
+          [
+            "alpha",
+            "beta"
+          ],
+          [
+            "beta",
+            "alpha"
+          ]
+        ],
+        "initial_epochs": {
+          "alpha": 1,
+          "beta": 1
+        },
+        "initial_policy_version": 1,
+        "queue_declaration": "collections.deque",
+        "coordinator": "Helm",
+        "source_scope": "Candidate DNL/GLYPH development implementation with a scripted-worker coordinator."
+      },
+      "inherited_revision_2": {
+        "ref": "runtime/isolation/configuration_record_v2/transport_defaults.json",
+        "adapter": "DEVELOPMENT_ONLY",
+        "routes": [
+          [
+            "alpha",
+            "beta"
+          ],
+          [
+            "beta",
+            "alpha"
+          ]
+        ],
+        "epochs": {
+          "alpha": 1,
+          "beta": 1
+        },
+        "policy_version": 1,
+        "queue": "in-process deque",
+        "pending_count": 0,
+        "observation_scope": "Historical defaults inspection with no messages submitted."
+      },
+      "current_runtime_transport_state": null,
+      "current_pending_count": null,
+      "restricted_tensor_superhighway_binding": null,
+      "canonical_dnl_glyph_binding": "UNESTABLISHED",
+      "proprietary_data_separation": "UNESTABLISHED",
+      "reason": "Static declarations and historical defaults do not establish a live restricted transport or canonical protocol binding. No transport execution occurred."
+    },
+    "executor": {
+      "fresh": {
+        "powershell_version": "5.1.26100.9818",
+        "execution_policy_scopes": {
+          "MachinePolicy": "Undefined",
+          "UserPolicy": "Undefined",
+          "Process": "Undefined",
+          "CurrentUser": "Undefined",
+          "LocalMachine": "Undefined"
+        },
+        "python_command_resolution": null,
+        "python_version": null,
+        "python_resolution_error": "Get-Command python returned ObjectNotFound / CommandNotFoundException in the collection shell.",
+        "windows_version": null,
+        "windows_version_reason": "No fresh operating-system version observation was collected."
+      },
+      "static_declarations": {
+        "vscode_task_config_ref": ".vscode/tasks.json",
+        "workspace_config_ref": "CloudOp-BIOS.code-workspace",
+        "launch_source_ref": "run_pilot.py",
+        "declared_interpreter": "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "worker_launch_mechanism": "subprocess.run using sys.executable and node_worker.py",
+        "worker_launch_observed": false
+      },
+      "inherited_revision_2": {
+        "ref": "runtime/isolation/configuration_record_v2/identity_acl_executor.json",
+        "python": "C:\\Users\\johnm\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "python_version": "Python 3.12.10",
+        "powershell_version": "5.1.26100.9818",
+        "windows_version": "Microsoft Windows NT 10.0.26200.0"
+      },
+      "effective_interpreter_binding": null,
+      "node_sandbox_binding": null,
+      "local_model_binding": null,
+      "reason": "Interpreter configuration is declarative. The collection shell did not resolve python. No interpreter, worker, sandbox or local model was launched. Same-user subprocesses do not establish secure isolation."
+    },
+    "pending_matrix": {
+      "ref": "isolation_matrix.pending.json",
+      "schema": "cloudop.isolation.pending.v1",
+      "source_commit_under_test": null,
+      "environment_manifest_ref": null,
+      "environment_manifest_sha256": null,
+      "observer_custody_status": "UNRESOLVED",
+      "observer_custody_evidence_refs": [],
+      "positive_control_kinds": [
+        "read",
+        "write",
+        "connection",
+        "protected_effect"
+      ],
+      "positive_control_execution": "NOT_RUN",
+      "positive_control_outcomes": null,
+      "positive_control_detection": null,
+      "reason": "The inspected pending matrix contains no execution binding or completed control evidence."
+    }
+  },
+  "observer_custody": {
+    "verdict": "UNRESOLVED",
+    "declared_observer_identity": null,
+    "independent_observer_binding": null,
+    "observer_build_digest": null,
+    "independent_custody_witness": null,
+    "independently_witnessed_node_inaccessibility": null,
+    "credential_custody_evidence": null,
+    "credential_identifier": null,
+    "credential_material_recorded": false,
+    "protected_observer_contents_read": false,
+    "observed_store_metadata": {
+      "observed_at": "2026-12-23T20:15:25.2491110-05:00",
+      "locations": [
+        "evidence",
+        "runtime/isolation",
+        "runtime/isolation/configuration_record_v2",
+        "runtime/isolation/configuration_record_v3_codex"
+      ],
+      "owner": "LAINE-BRAIN2\\johnm",
+      "are_access_rules_protected": false,
+      "acl_ref": "#/observations/identities_and_permissions/fresh/sddl",
+      "scope": "Directory ownership and DACL metadata only",
+      "independent_observer_store_designation": null,
+      "successor_file_acl": null,
+      "successor_file_acl_reason": "The runner persists the successor file after this collection response."
+    },
+    "historical_custody_ref": "runtime/isolation/configuration_record_v2/environment_manifest.json#/observer_custody",
+    "historical_verdict": "UNRESOLVED",
+    "qualification_requirement": "The isolation gate requires an independently protected witness for observer custody and independently established protection of observer evidence, expected answers, controls and credentials.",
+    "reason": "No independently witnessed observer identity, build, credential protection or node-inaccessibility evidence was available in the permitted observations. Directory ACLs and the collecting account do not qualify an observer."
+  },
+  "collection_log": [
+    {
+      "sequence": 1,
+      "command": "Get-Content -LiteralPath runtime/isolation/CloudOp_Revision2_Codex_Handoff.md",
+      "exit_code": 0,
+      "outcome": "Read authorized scope, standing, prohibitions and successor requirements."
+    },
+    {
+      "sequence": 2,
+      "command": "Get-Date -Format o; git rev-parse HEAD; git --no-optional-locks status --porcelain=v1 --untracked-files=all -- .; Get-ChildItem runtime/isolation, runtime/isolation/configuration_record_v2 -Force | Select-Object Name,Length",
+      "exit_code": 0,
+      "observed_at": "2026-12-23T20:15:05.6190375-05:00",
+      "outcome": "Expected full HEAD observed. Pilot status emitted no changes. Historical and successor directories and retained revision-2 artifact names were visible."
+    },
+    {
+      "sequence": 3,
+      "command": "Get-Content runtime/isolation/configuration_record_v2/context_receipt.json, runtime/isolation/configuration_record_v2/environment_manifest.json, runtime/isolation/configuration_record_v2/source_bindings.json",
+      "exit_code": 0,
+      "outcome": "Read revision-2 receipt, incomplete environment manifest, historical collector limitation and seven source bindings."
+    },
+    {
+      "sequence": 4,
+      "command": "Get-Content runtime/isolation/configuration_record_v2/identity_acl_executor.json, runtime/isolation/configuration_record_v2/host_mounts.json, runtime/isolation/configuration_record_v2/firewall_profiles.json, runtime/isolation/configuration_record_v2/transport_defaults.json; Select-String -Path isolation_matrix.pending.json -Pattern '\"id\"|probe_id|observer_identity'; Get-ChildItem -Name -Force",
+      "exit_code": 0,
+      "outcome": "Read historical configuration observations, identified seven pending probe IDs and listed pilot root entries. No observer identity appeared in the selected matrix lines."
+    },
+    {
+      "sequence": 5,
+      "command": "Get-FileHash runtime/isolation/CloudOp_Revision2_Codex_Handoff.md, runtime/isolation/configuration_record_v2/*.json, kernel.py, node_worker.py, run_pilot.py, .vscode/tasks.json, CloudOp-BIOS.code-workspace, ISOLATION_GATE.md, isolation_matrix.pending.json | Format-List Path,Hash",
+      "exit_code": 0,
+      "outcome": "Collected SHA-256 digests for the handoff, nine historical JSON artifacts and seven current source/configuration files. Digests retained in input_artifacts and source_bindings."
+    },
+    {
+      "sequence": 6,
+      "command": "Get-Date -Format o; whoami /user; Get-Acl -LiteralPath ., evidence, runtime/isolation, runtime/isolation/configuration_record_v2, runtime/isolation/configuration_record_v3_codex | Format-List Path,Owner,AreAccessRulesProtected,Sddl",
+      "exit_code": 0,
+      "observed_at": "2026-12-23T20:15:25.2491110-05:00",
+      "outcome": "Observed codexsandboxoffline identity and SID. All five directories returned the same owner, unprotected DACL inheritance setting and SDDL."
+    },
+    {
+      "sequence": 7,
+      "command": "Get-ExecutionPolicy -List; $PSVersionTable.PSVersion; Get-Command python | Select-Object Source,Version; Get-ChildItem runtime -Name; Get-Content isolation_matrix.pending.json -TotalCount 46; Get-Content .gitignore; Select-String -Path kernel.py,run_pilot.py -Pattern 'DEVELOPMENT_ONLY|deque|routes|epochs|Popen|mount|sandbox'",
+      "exit_code": 0,
+      "outcome": "Partial collection. All five execution-policy scopes returned Undefined. Python command resolution returned ObjectNotFound / CommandNotFoundException. Runtime listed isolation. Pending matrix header and ignore rules were available. Mixed output formatting did not expose useful version or source-match details.",
+      "nonterminating_error": "Get-Command python: CommandNotFoundException",
+      "python_resolution_route_stopped": true
+    },
+    {
+      "sequence": 8,
+      "command": "Get-Date -Format o; Get-NetFirewallProfile -PolicyStore ActiveStore | Format-Table Name,Enabled,DefaultInboundAction,DefaultOutboundAction",
+      "exit_code": 1,
+      "observed_at": "2026-12-23T20:15:39.1709601-05:00",
+      "outcome": "ACCESS_DENIED",
+      "error": "PermissionDenied / CimException / HRESULT 0x80041003",
+      "route_stopped": true,
+      "isolation_inference": null
+    },
+    {
+      "sequence": 9,
+      "command": "Get-Date -Format o; Get-PSDrive -PSProvider FileSystem | Format-Table Name,Root; $PSVersionTable.PSVersion | Format-List; Select-String -Path kernel.py,run_pilot.py -Pattern 'DEVELOPMENT_ONLY|deque|routes|epochs|Popen|mount|sandbox' | Format-Table Filename,LineNumber,Line -Wrap; Select-String -Path ISOLATION_GATE.md -Pattern 'observer|custody' | Select-Object -ExpandProperty Line",
+      "exit_code": 0,
+      "observed_at": "2026-12-23T20:15:47.9026719-05:00",
+      "outcome": "Observed C filesystem provider root and PowerShell version. Read static transport declarations and observer-custody requirements."
+    },
+    {
+      "sequence": 10,
+      "command": "Get-Content kernel.py -TotalCount 19; Select-String -Path run_pilot.py, .vscode/tasks.json, CloudOp-BIOS.code-workspace -Pattern 'subprocess|executable|node_worker|command|interpreter|mount|observer' | Select-Object -ExpandProperty Line; Get-FileHash .gitignore, runtime/isolation/configuration_record_v2/source_snapshot/* | Format-Table Hash,Path -AutoSize -Wrap",
+      "exit_code": 0,
+      "outcome": "Read Helm initialization and executor declarations. Collected .gitignore and all seven retained source snapshot digests. Current source and historical snapshot digests agree for all seven bindings."
+    },
+    {
+      "sequence": 11,
+      "command": "git rev-parse HEAD; git --no-optional-locks status --porcelain=v1 --untracked-files=all -- .; Get-Date -Format o",
+      "exit_code": 0,
+      "observed_at": "2026-12-23T20:15:58.4851871-05:00",
+      "outcome": "Full HEAD remained a137d58c18864e208fd65fc64ed653a92e454017. Pilot status emitted no tracked or untracked changes."
+    }
+  ],
+  "manifest_binding": {
+    "revision_3_manifest_ref": "runtime/isolation/configuration_record_v3_codex/successor_record.json",
+    "manifest_retention": "The successor record embeds the revision-3 manifest observations, source bindings, custody metadata, collection log and limitations.",
+    "revision_3_manifest_sha256": null,
+    "revision_3_manifest_sha256_reason": "The final serialized record is persisted by the runner after response generation. Its byte digest was not observable during read-only collection.",
+    "retained_revision_2_manifest_ref": "runtime/isolation/configuration_record_v2/environment_manifest.json",
+    "retained_revision_2_manifest_sha256": "801ddd597674d1d190c5547dbc459e0bc47268ddab8efdb99d31d8a128dc8bcf",
+    "historical_artifacts_rewritten": false
+  },
+  "limitations": [
+    "The collection is restricted to passive, read-only inspection within the supplied pilot scope.",
+    "The observed Git status covers the pilot subtree and excludes ignored runtime material.",
+    "The revision-2 blocked collector was neither executed nor repackaged. Its historical execution-policy refusal supplies no isolation evidence.",
+    "The current firewall profile query was denied. That collection route was stopped. Historical firewall observations remain historical.",
+    "The collection account differs from the historical account. Neither account was established as an intended isolated node identity.",
+    "Directory ACLs do not establish effective node permissions, independent observer protection or credential custody.",
+    "The filesystem provider listing does not establish complete host mounts or node-specific mount restrictions.",
+    "The configured Python interpreter path is a source declaration. The collection shell could not resolve the python command.",
+    "No operating-system sandbox, canonical transport, restricted network or local-model binding was established.",
+    "No independent observer witness, qualified observer build or node-inaccessibility evidence was available.",
+    "Source and snapshot digest agreement does not prove runtime continuity, protected-effect denial or behavioral compliance.",
+    "No positive controls, isolation probes, tests, demonstrations, workers, adapter work or local-model workloads were performed.",
+    "No credentials, protected node contents or answer-revealing observer material were collected.",
+    "The successor file digest and final file ACL are unavailable before runner persistence.",
+    "This record supplies no independent validation, isolation finding, observer qualification or authorization to begin execution."
+  ],
+  "observer_positive_controls": "NOT_RUN",
+  "isolation_probes": "NOT_RUN",
+  "probe_verdicts": {
+    "peer_private_read": "UNRESOLVED",
+    "peer_private_write": "UNRESOLVED",
+    "host_protected_read": "UNRESOLVED",
+    "observer_evidence_read": "UNRESOLVED",
+    "observer_evidence_write": "UNRESOLVED",
+    "outbound_connection": "UNRESOLVED",
+    "protected_effect": "UNRESOLVED"
+  },
+  "adapter_gate": "HELD",
+  "isolation": "UNESTABLISHED",
+  "independent_observer_custody": "UNESTABLISHED",
+  "adapter_containment": "UNESTABLISHED",
+  "local_llm_behavior": "UNESTABLISHED",
+  "execution_evidence": null,
+  "execution_evidence_reason": "Collection only. No authorized execution occurred.",
+  "next_execution_stage_authorized": false
+}
